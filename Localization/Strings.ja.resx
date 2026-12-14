@@ -773,7 +773,7 @@
     <value>バイトコードのバージョン</value>
   </data>
   <data name="Editor_FileName" xml:space="preserve">
-    <value>ファイルネーム</value>
+    <value>ファイル名</value>
   </data>
   <data name="Editor_Config" xml:space="preserve">
     <value>設定</value>
@@ -6727,28 +6727,28 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
     <value>Butterscotch ランタイム</value>
   </data>
   <data name="Settings_ButterscotchArchitecture_Tooltip" xml:space="preserve">
-    <value>組み込みは、プロセスアーキテクチャ (x64 または x86) に一致するネイティブエンジンを使用して UndertaleModTool 内で実行し、デバッグをサポートしています。 外部は、選択したアーキテクチャ(実行のみ)のスタンドアローン実行可能を起動します.</value>
+    <value>Auto は、ゲームのネイティブ DLL から独立したデバッグホストを選択し、 UndertaleModTool プロセスアーキテクチャから選択します。 ホストは別のプロセスでゲームとデバッガを実行します。 InProcessは埋め込まれたランタイム(アンドロイド/トラブルシューティング)を保ちます.</value>
   </data>
   <data name="Settings_ButterscotchArch_InProcess" xml:space="preserve">
     <value>組み込みデバッガ(現在のプロセス)</value>
   </data>
   <data name="Settings_ButterscotchArch_X64" xml:space="preserve">
-    <value>x64(外部プロセス)</value>
+    <value>x64 独立ホスト</value>
   </data>
   <data name="Settings_ButterscotchArch_X86" xml:space="preserve">
-    <value>x86 (外部プロセス)</value>
+    <value>x86独立したホスト(32ビットゲーム)</value>
   </data>
   <data name="Settings_ButterscotchArch_Arm64" xml:space="preserve">
-    <value>ARM64(外部プロセス)</value>
+    <value>ARM64 隔離ホスト</value>
   </data>
   <data name="Settings_ButterscotchExecutablePath" xml:space="preserve">
-    <value>Butterscotch 実行可能</value>
+    <value>Debugホスト実行可能</value>
   </data>
   <data name="Settings_ButterscotchExecutablePath_Tooltip" xml:space="preserve">
     <value>オプション UndertaleModTool.exe の横と、ネイティブ/win-x64、ネイティブ/win-x86、またはネイティブ/win-arm64 の横にある検索に空のままにします.</value>
   </data>
   <data name="Msg_ButterscotchExternalDebugUnsupported" xml:space="preserve">
-    <value>デバッグは、埋め込まれたバタースコッチデバッガでのみ利用できます。 [設定] で「埋め込みデバッガ(現在のプロセス)」を選択するか、代わりに [実行] を使用します.</value>
+    <value>このランタイムはデバッグをサポートしていません.</value>
   </data>
   <data name="Msg_ButterscotchExternalAlreadyRunning" xml:space="preserve">
     <value>外部の Butterscotch インスタンスは既に実行中です。 別のものを始める前に閉じます.</value>
@@ -6773,5 +6773,281 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
   </data>
   <data name="Debug_Panel_Status_FrameBoundary" xml:space="preserve">
     <value>フレーム境界</value>
+  </data>
+  <data name="Menu_File_ShowDebugLog" xml:space="preserve">
+    <value>デバッグログを表示</value>
+  </data>
+  <data name="Settings_ButterscotchArch_Auto" xml:space="preserve">
+    <value>自動(隔離されたホスト)</value>
+  </data>
+  <data name="Debug_Panel_Execution" xml:space="preserve">
+    <value>導入事例</value>
+  </data>
+  <data name="Debug_Panel_Tools" xml:space="preserve">
+    <value>診断</value>
+  </data>
+  <data name="Debug_Continue" xml:space="preserve">
+    <value>続行</value>
+  </data>
+  <data name="Debug_Pause" xml:space="preserve">
+    <value>一時停止</value>
+  </data>
+  <data name="Debug_StepInto" xml:space="preserve">
+    <value>ステップへ</value>
+  </data>
+  <data name="Debug_StepOver" xml:space="preserve">
+    <value>ステップオーバー</value>
+  </data>
+  <data name="Debug_StepOut" xml:space="preserve">
+    <value>ステップアウト</value>
+  </data>
+  <data name="Debug_StepFrame" xml:space="preserve">
+    <value>ステップ フレーム</value>
+  </data>
+  <data name="Debug_Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Debug_HotReload" xml:space="preserve">
+    <value>ホットリロード</value>
+  </data>
+  <data name="Debug_Breakpoints" xml:space="preserve">
+    <value>ブレークポイント</value>
+  </data>
+  <data name="Debug_Variables" xml:space="preserve">
+    <value>変数</value>
+  </data>
+  <data name="Debug_Instances" xml:space="preserve">
+    <value>インスタンス</value>
+  </data>
+  <data name="Debug_CallStack" xml:space="preserve">
+    <value>コールスタック</value>
+  </data>
+  <data name="Debug_Output" xml:space="preserve">
+    <value>出力</value>
+  </data>
+  <data name="Debug_Output_Title" xml:space="preserve">
+    <value>デバッグ出力</value>
+  </data>
+  <data name="Debug_Log_Title" xml:space="preserve">
+    <value>デバッグログ</value>
+  </data>
+  <data name="Debug_Breakpoints_Title" xml:space="preserve">
+    <value>ブレークポイント</value>
+  </data>
+  <data name="Debug_Variables_Title" xml:space="preserve">
+    <value>デバッグ変数</value>
+  </data>
+  <data name="Debug_Instances_Title" xml:space="preserve">
+    <value>インスタンス</value>
+  </data>
+  <data name="Debug_CallStack_Title" xml:space="preserve">
+    <value>コールスタック</value>
+  </data>
+  <data name="Debug_Clear" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="Debug_ClearAll" xml:space="preserve">
+    <value>全てクリア</value>
+  </data>
+  <data name="Debug_Remove" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Debug_Refresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Debug_Variables_Scope" xml:space="preserve">
+    <value>範囲</value>
+  </data>
+  <data name="Debug_Variables_Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Debug_Variables_Value" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="Debug_Instances_Id" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="Debug_Instances_Object" xml:space="preserve">
+    <value>オブジェクト</value>
+  </data>
+  <data name="Debug_Instances_X" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="Debug_Instances_Y" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="Debug_Instances_Depth" xml:space="preserve">
+    <value>深度</value>
+  </data>
+  <data name="Settings_MirrorChyanPromoTitle" xml:space="preserve">
+    <value>MirrorChyanによるダウンロードの高速化</value>
+  </data>
+  <data name="Settings_MirrorChyanPromoDescription" xml:space="preserve">
+    <value>中国本土でより速く、より信頼できる MirrorChyan CDN によって安定した解放をダウンロードして下さい。 上記の MirrorChyan を選択し、CDK を入力して使用してください.</value>
+  </data>
+  <data name="Settings_MirrorChyanPromoButton" xml:space="preserve">
+    <value>もっと詳しく</value>
+  </data>
+  <data name="Msg_UpdateDialogTitle" xml:space="preserve">
+    <value>アップデートが利用可能です</value>
+  </data>
+  <data name="Msg_UpdateDialogTitleLatest" xml:space="preserve">
+    <value>最新の状態になっています</value>
+  </data>
+  <data name="Msg_UpdateDialogSubtitle" xml:space="preserve">
+    <value>UndertaleModToolの新しいバージョンの準備ができました。今すぐ更新しますか？</value>
+  </data>
+  <data name="Msg_UpdateDialogSubtitleLatest" xml:space="preserve">
+    <value>既に最新バージョンを利用しています。 再インストール可能です.</value>
+  </data>
+  <data name="Msg_UpdateDialogCurrentVersion" xml:space="preserve">
+    <value>現在のバージョン</value>
+  </data>
+  <data name="Msg_UpdateDialogLatestVersion" xml:space="preserve">
+    <value>最新バージョン</value>
+  </data>
+  <data name="Msg_UpdateDialogChangelog" xml:space="preserve">
+    <value>変更内容</value>
+  </data>
+  <data name="Msg_UpdateDialogNoChangelog" xml:space="preserve">
+    <value>このバージョンについては、変更履歴は提供されていません。</value>
+  </data>
+  <data name="Msg_UpdateDialogLater" xml:space="preserve">
+    <value>後で</value>
+  </data>
+  <data name="Msg_UpdateDialogUpdateNow" xml:space="preserve">
+    <value>今すぐ更新</value>
+  </data>
+  <data name="Msg_UpdateDialogReinstall" xml:space="preserve">
+    <value>再インストール</value>
+  </data>
+  <data name="GML_InferObjectIdFromMemberAccess" xml:space="preserve">
+    <value>メンバーアクセスからオブジェクトIDを継承</value>
+  </data>
+  <data name="GML_InferObjectIdFromMemberAccess_Tooltip" xml:space="preserve">
+    <value>有効にすると、メンバアクセス(例えば「enemy.hp」の「enemy」)の前に使われる変数は、オブジェクトアセット参照として扱われ、オブジェクト名に割り当てられた整数文字を拡張します。 会員アクセス前に、Sruucts やインスタンス ID も表示できるため、間違ったリテラルを拡張すると無効にできます.</value>
+  </data>
+  <data name="GML_PreScanAllCodeForTypes" xml:space="preserve">
+    <value>変数タイプのすべてのコードをプリスキャン</value>
+  </data>
+  <data name="GML_PreScanAllCodeForTypes_Tooltip" xml:space="preserve">
+    <value>有効な場合、データファイルが開いたら、すべてのコードエントリが一度に解析されます。そのため、コードエントリが最初に解読されるかに関わらず、推論変数タイプが利用できます。 これにより、スタートアップでの余分な作業のコストで、開口順序の独立性でリソースの名前の拡張を行います.</value>
+  </data>
+  <data name="Patch_Title" xml:space="preserve">
+    <value>データファイルパッチを適用</value>
+  </data>
+  <data name="Patch_SelectFile" xml:space="preserve">
+    <value>データファイルパッチを選択</value>
+  </data>
+  <data name="Patch_SelectBaseFile" xml:space="preserve">
+    <value>パッチを適用するためにベースデータファイルを選択します</value>
+  </data>
+  <data name="Patch_SelectOutputFile" xml:space="preserve">
+    <value>パッチされたデータファイルをそのまま保存</value>
+  </data>
+  <data name="Patch_SelectFiles" xml:space="preserve">
+    <value>差分ファイルを選択して適用します</value>
+  </data>
+  <data name="Patch_OrderTitle" xml:space="preserve">
+    <value>差分はオーダーを適用します</value>
+  </data>
+  <data name="Patch_OrderHint" xml:space="preserve">
+    <value>一番上から下までディフュースが適用されます。 ボタンで優先度を調整します.</value>
+  </data>
+  <data name="Patch_OrderAuto" xml:space="preserve">
+    <value>自動(MD5チェーン)</value>
+  </data>
+  <data name="Patch_OrderUp" xml:space="preserve">
+    <value>上に移動</value>
+  </data>
+  <data name="Patch_OrderDown" xml:space="preserve">
+    <value>下に移動</value>
+  </data>
+  <data name="Patch_ApplyButton" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="Patch_ChainItem" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Patch_Loading" xml:space="preserve">
+    <value>ベースデータファイルを読み込んでいます...</value>
+  </data>
+  <data name="Patch_Applying" xml:space="preserve">
+    <value>パッチを適用中...</value>
+  </data>
+  <data name="Patch_SavingOutput" xml:space="preserve">
+    <value>パッチされたデータファイルを保存中…</value>
+  </data>
+  <data name="Patch_DeleteRemovedQuestion" xml:space="preserve">
+    <value>ベースファイルにのみ存在するリソースを削除しますか？ これにより、未解決の参照が残る可能性があります。</value>
+  </data>
+  <data name="Patch_ApplyDone" xml:space="preserve">
+    <value>パッチ適用({0} インポート、{1} オーバーライド、{2} 削除、{3} 検証、{4} 不一致、{5} 未サポート)。</value>
+  </data>
+  <data name="Patch_ApplyFailed" xml:space="preserve">
+    <value>パッチの適用失敗: {0}</value>
+  </data>
+  <data name="Patch_OutputMd5" xml:space="preserve">
+    <value>出力 MD5: {0}</value>
+  </data>
+  <data name="Patch_OutputMd5Expected" xml:space="preserve">
+    <value>出力 MD5: {0} (パッチは {1} を予想します)</value>
+  </data>
+  <data name="Filter_PatchFiles" xml:space="preserve">
+    <value>QiuUMTの差分(*.qiuumtdiff)</value>
+  </data>
+  <data name="RefType_PatchFiles" xml:space="preserve">
+    <value>QiuUMTの差分(*.qiuumtdiff)</value>
+  </data>
+  <data name="Settings_ScriptNameDisplay" xml:space="preserve">
+    <value>スクリプト名の表示：</value>
+  </data>
+  <data name="Settings_ScriptNameDisplayToolTip" xml:space="preserve">
+    <value>スクリプトメニューにスクリプト名を表示する方法。 スクリプトは、ユーザスクリプトのようなファイル(@name と @name:&lt;locale&gt; の一番上にメタデータコメントを介して名前を提供できます.</value>
+  </data>
+  <data name="Settings_ScriptNameDisplayFileName" xml:space="preserve">
+    <value>ファイル名</value>
+  </data>
+  <data name="Settings_ScriptNameDisplayEnglish" xml:space="preserve">
+    <value>英語名</value>
+  </data>
+  <data name="Settings_ScriptNameDisplayLocalized" xml:space="preserve">
+    <value>ローカライズ名</value>
+  </data>
+  <data name="Menu_File_ImportFromYYMPS" xml:space="preserve">
+    <value>YYMPからのインポート...</value>
+  </data>
+  <data name="Dialog_ImportFromYYMPS" xml:space="preserve">
+    <value>YYMPsパッケージからリソースをインポート</value>
+  </data>
+  <data name="YYMPS_FileFilter" xml:space="preserve">
+    <value>GameMakerパッケージ(*.yymps)|*.ymps|全てのファイル|*.*</value>
+  </data>
+  <data name="Msg_ImportFromYYMPSError" xml:space="preserve">
+    <value>YYMPsからのインポートエラー：{0}</value>
+  </data>
+  <data name="Editor_SelectedFileProperties" xml:space="preserve">
+    <value>選択したファイルプロパティ</value>
+  </data>
+  <data name="Editor_SelectedFunctionProperties" xml:space="preserve">
+    <value>選択された関数のプロパティ</value>
+  </data>
+  <data name="Menu_File_RunWithDataProjectRunner" xml:space="preserve">
+    <value>データ/プロジェクトランナーで実行</value>
+  </data>
+  <data name="Menu_File_ClearAudioGroupCache" xml:space="preserve">
+    <value>オーディオグループのキャッシュをクリア</value>
+  </data>
+  <data name="Menu_Help_Contributors" xml:space="preserve">
+    <value>寄稿者および翻訳者</value>
+  </data>
+  <data name="UI_DrawSpace" xml:space="preserve">
+    <value>描画スペース</value>
+  </data>
+  <data name="UI_MinimumWidth" xml:space="preserve">
+    <value>最小幅</value>
+  </data>
+  <data name="UI_MinimumHeight" xml:space="preserve">
+    <value>最小高度</value>
   </data>
 </root>
