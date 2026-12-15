@@ -7050,4 +7050,223 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
   <data name="UI_MinimumHeight" xml:space="preserve">
     <value>最小高度</value>
   </data>
+  <data name="UI_MaximumWidth" xml:space="preserve">
+    <value>最大幅</value>
+  </data>
+  <data name="UI_MaximumHeight" xml:space="preserve">
+    <value>最大高度</value>
+  </data>
+  <data name="UI_OffsetLeft" xml:space="preserve">
+    <value>左寄せ</value>
+  </data>
+  <data name="UI_OffsetRight" xml:space="preserve">
+    <value>右寄せ</value>
+  </data>
+  <data name="UI_OffsetTop" xml:space="preserve">
+    <value>上寄せ</value>
+  </data>
+  <data name="UI_OffsetBottom" xml:space="preserve">
+    <value>下寄せ</value>
+  </data>
+  <data name="UI_ClipsContents" xml:space="preserve">
+    <value>クリップコンテンツ</value>
+  </data>
+  <data name="UI_PositionType" xml:space="preserve">
+    <value>位置のタイプ</value>
+  </data>
+  <data name="UI_AlignSelf" xml:space="preserve">
+    <value>自己整列</value>
+  </data>
+  <data name="UI_MarginLeft" xml:space="preserve">
+    <value>左余白</value>
+  </data>
+  <data name="UI_MarginRight" xml:space="preserve">
+    <value>右余白</value>
+  </data>
+  <data name="UI_MarginTop" xml:space="preserve">
+    <value>上余白</value>
+  </data>
+  <data name="UI_MarginBottom" xml:space="preserve">
+    <value>下余白</value>
+  </data>
+  <data name="UI_FlexGrow" xml:space="preserve">
+    <value>屈曲を増加</value>
+  </data>
+  <data name="UI_FlexShrink" xml:space="preserve">
+    <value>屈曲の収縮</value>
+  </data>
+  <data name="UI_Anchor" xml:space="preserve">
+    <value>アンカー</value>
+  </data>
+  <data name="UI_StretchHeight" xml:space="preserve">
+    <value>伸長高度</value>
+  </data>
+  <data name="UI_TileH" xml:space="preserve">
+    <value>タイル H</value>
+  </data>
+  <data name="UI_TileV" xml:space="preserve">
+    <value>タイルV</value>
+  </data>
+  <data name="UI_KeepAspect" xml:space="preserve">
+    <value>側面をキープ</value>
+  </data>
+  <data name="UI_PositionXY" xml:space="preserve">
+    <value>位置 X/Y</value>
+  </data>
+  <data name="UI_ScaleXY" xml:space="preserve">
+    <value>スケールX/Y</value>
+  </data>
+  <data name="UI_AlignItems" xml:space="preserve">
+    <value>項目を揃える</value>
+  </data>
+  <data name="UI_FlexDirection" xml:space="preserve">
+    <value>屈曲方向</value>
+  </data>
+  <data name="UI_FlexWrap" xml:space="preserve">
+    <value>屈曲の改行</value>
+  </data>
+  <data name="UI_StretchWidth" xml:space="preserve">
+    <value>伸長の幅</value>
+  </data>
+  <data name="UI_AlignContent" xml:space="preserve">
+    <value>項目の内容</value>
+  </data>
+  <data name="UI_GapRow" xml:space="preserve">
+    <value>隙間の行</value>
+  </data>
+  <data name="UI_GapColumn" xml:space="preserve">
+    <value>隙間の列</value>
+  </data>
+  <data name="UI_PaddingLeft" xml:space="preserve">
+    <value>左揃え</value>
+  </data>
+  <data name="UI_PaddingRight" xml:space="preserve">
+    <value>右揃え</value>
+  </data>
+  <data name="UI_PaddingTop" xml:space="preserve">
+    <value>上揃え</value>
+  </data>
+  <data name="UI_PaddingBottom" xml:space="preserve">
+    <value>下揃え</value>
+  </data>
+  <data name="UI_JustifyContent" xml:space="preserve">
+    <value>コンテンツを両端揃えにする</value>
+  </data>
+  <data name="UI_LayoutDirection" xml:space="preserve">
+    <value>レイアウトの方向</value>
+  </data>
+  <data name="Room_MirrorX" xml:space="preserve">
+    <value>ミラー(X)</value>
+  </data>
+  <data name="Room_FlipY" xml:space="preserve">
+    <value>反転 (Y)</value>
+  </data>
+  <data name="Room_RotateZ" xml:space="preserve">
+    <value>回転(Z)</value>
+  </data>
+  <data name="Settings_ConfirmBeforeRunningScripts" xml:space="preserve">
+    <value>スクリプトを実行する前に確認</value>
+  </data>
+  <data name="Settings_ConfirmBeforeRunningScriptsToolTip" xml:space="preserve">
+    <value>スクリプトメニューから選択したスクリプトを実行する前に、確認ダイアログが表示されます。 Android でデフォルトで有効。</value>
+  </data>
+  <data name="Settings_AlwaysSaveProjectData" xml:space="preserve">
+    <value>プロジェクトの指定されたデータファイルに保存を常に保存</value>
+  </data>
+  <data name="Settings_EnableLocalizationStringPreview" xml:space="preserve">
+    <value>ローカライゼーション文字列のプレビューを有効にする</value>
+  </data>
+  <data name="Settings_EnableLocalizationStringPreviewToolTip" xml:space="preserve">
+    <value>有効にすると、UndertaleとDeltaruneのChapter1のデコンパイルコードがコメントとしてローカライズされた文字列のプレビューが表示されます。</value>
+  </data>
+  <data name="Common_Help" xml:space="preserve">
+    <value>ヘルプ</value>
+  </data>
+  <data name="Contributors_CodeFork" xml:space="preserve">
+    <value>コードの貢献者（このフォーク）</value>
+  </data>
+  <data name="Contributors_CodeUpstream" xml:space="preserve">
+    <value>コードの貢献者（QiuUTMTv4 アップストリーム）</value>
+  </data>
+  <data name="ImportGraphics_CanReplace" xml:space="preserve">
+    <value>置き換え可能</value>
+  </data>
+  <data name="ImportGraphics_DimensionMismatch" xml:space="preserve">
+    <value>次元の不一致</value>
+  </data>
+  <data name="ImportGraphics_FrameOutOfRange" xml:space="preserve">
+    <value>範囲のフレーム</value>
+  </data>
+  <data name="ImportGraphics_NewBackground" xml:space="preserve">
+    <value>新しい背景</value>
+  </data>
+  <data name="ImportGraphics_NewSprite" xml:space="preserve">
+    <value>新しいスプライト</value>
+  </data>
+  <data name="Room_ToggleTreeView" xml:space="preserve">
+    <value>ツリー表示の切り替え</value>
+  </data>
+  <data name="Room_ToggleProperties" xml:space="preserve">
+    <value>プロパティの表示/非表示を切り替える</value>
+  </data>
+  <data name="Room_SaveAsImage" xml:space="preserve">
+    <value>画像として保存</value>
+  </data>
+  <data name="Room_Lock" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="Room_SelectAnyLayer" xml:space="preserve">
+    <value>レイヤーを選択</value>
+  </data>
+  <data name="Room_Grid" xml:space="preserve">
+    <value>グリッド</value>
+  </data>
+  <data name="Room_Zoom" xml:space="preserve">
+    <value>ズーム</value>
+  </data>
+  <data name="Settings_UnknownEnumName" xml:space="preserve">
+    <value>未知の列の名前:</value>
+  </data>
+  <data name="Settings_UnknownEnumNameToolTip" xml:space="preserve">
+    <value>Integer 定数が既知の型なしで enum として検出されるとき、自動生成された enum 宣言に使用される名前(デフォルト: "UnknownEnum").</value>
+  </data>
+  <data name="Settings_UnknownEnumValuePattern" xml:space="preserve">
+    <value>未知のenum値の名前のパターン:</value>
+  </data>
+  <data name="Settings_UnknownEnumValuePatternToolTip" xml:space="preserve">
+    <value>生成された未知の列内の値のパターンを書式化します。 '{0}' は、 'Value {0}' が 'Value 0', 'Value 1'...' に置き換えられます。</value>
+  </data>
+  <data name="Settings_UnknownArgumentNamePattern" xml:space="preserve">
+    <value>未知の引数名のパターン:</value>
+  </data>
+  <data name="Settings_UnknownArgumentNamePatternToolTip" xml:space="preserve">
+    <value>Unnamed 引数のパターンを書式化します。 '{0}' は引数のインデックスに置換されます(例: 'arg{0}' は 'arg0', 'arg1'...)。</value>
+  </data>
+  <data name="GML_AroundEnums" xml:space="preserve">
+    <value>周囲の列</value>
+  </data>
+  <data name="GML_AroundEnums_Tooltip" xml:space="preserve">
+    <value>有効にすると、列の前後に空の行を追加します.</value>
+  </data>
+  <data name="Editor_Refactor" xml:space="preserve">
+    <value>リファクタ</value>
+  </data>
+  <data name="Editor_Refactor_Rename" xml:space="preserve">
+    <value>リネーム…</value>
+  </data>
+  <data name="Editor_Refactor_RenameTitle" xml:space="preserve">
+    <value>リネーム</value>
+  </data>
+  <data name="Editor_Refactor_RenamePrompt" xml:space="preserve">
+    <value>"{0}" の新しい名前:</value>
+  </data>
+  <data name="Editor_Refactor_EncapsulateAsScript" xml:space="preserve">
+    <value>スクリプトとしてカプセル化...</value>
+  </data>
+  <data name="Editor_Refactor_ConvertSwitchToIfElse" xml:space="preserve">
+    <value>If-elseチェーンへの変換</value>
+  </data>
+  <data name="Editor_Refactor_ConvertIfElseToSwitch" xml:space="preserve">
+    <value>スイッチケースチェーンへの変換</value>
+  </data>
 </root>
