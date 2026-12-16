@@ -6727,7 +6727,7 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
     <value>Butterscotch ランタイム</value>
   </data>
   <data name="Settings_ButterscotchArchitecture_Tooltip" xml:space="preserve">
-    <value>Auto は、ゲームのネイティブ DLL から独立したデバッグホストを選択し、 UndertaleModTool プロセスアーキテクチャから選択します。 ホストは別のプロセスでゲームとデバッガを実行します。 InProcessは埋め込まれたランタイム(アンドロイド/トラブルシューティング)を保ちます.</value>
+    <value>Auto は、ゲームのネイティブ DLL から独立したデバッグホストを選択し、 UndertaleModTool プロセスアーキテクチャから選択します。 ホストは別のプロセスでゲームとデバッガを実行します。 InProcessは埋め込まれたランタイム(アンドロイド/トラブルシューティング)を保ちます。</value>
   </data>
   <data name="Settings_ButterscotchArch_InProcess" xml:space="preserve">
     <value>組み込みデバッガ(現在のプロセス)</value>
@@ -6745,19 +6745,19 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
     <value>Debugホスト実行可能</value>
   </data>
   <data name="Settings_ButterscotchExecutablePath_Tooltip" xml:space="preserve">
-    <value>オプション UndertaleModTool.exe の横と、ネイティブ/win-x64、ネイティブ/win-x86、またはネイティブ/win-arm64 の横にある検索に空のままにします.</value>
+    <value>オプション UndertaleModTool.exe の横と、ネイティブ/win-x64、ネイティブ/win-x86、またはネイティブ/win-arm64 の横にある検索に空のままにします。</value>
   </data>
   <data name="Msg_ButterscotchExternalDebugUnsupported" xml:space="preserve">
-    <value>このランタイムはデバッグをサポートしていません.</value>
+    <value>このランタイムはデバッグをサポートしていません。</value>
   </data>
   <data name="Msg_ButterscotchExternalAlreadyRunning" xml:space="preserve">
-    <value>外部の Butterscotch インスタンスは既に実行中です。 別のものを始める前に閉じます.</value>
+    <value>外部の Butterscotch インスタンスは既に実行中です。 別のものを始める前に閉じます。</value>
   </data>
   <data name="Msg_ButterscotchSaveBeforeRun" xml:space="preserve">
-    <value>Butterscotchを実行する前にデータを保存します.</value>
+    <value>Butterscotchを実行する前にデータを保存します。</value>
   </data>
   <data name="Msg_ButterscotchEmbeddedUnsupported" xml:space="preserve">
-    <value>埋め込まれた Butterscotch デバッガは、 UndertaleModTool プロセスアーキテクチャ (x64 または x86) に一致するネイティブ bsdbg.dll が必要です。 ツール/ビルド-bsdbg.ps1 でビルドするか、設定の外部アーキテクチャを選択します.</value>
+    <value>埋め込まれた Butterscotch デバッガは、 UndertaleModTool プロセスアーキテクチャ (x64 または x86) に一致するネイティブ bsdbg.dll が必要です。 ツール/ビルド-bsdbg.ps1 でビルドするか、設定の外部アーキテクチャを選択します。</value>
   </data>
   <data name="Debug_Panel_Title" xml:space="preserve">
     <value>Butterscotchデバッグ</value>
@@ -7268,5 +7268,347 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
   </data>
   <data name="Editor_Refactor_ConvertIfElseToSwitch" xml:space="preserve">
     <value>スイッチケースチェーンへの変換</value>
+  </data>
+  <data name="Editor_SurroundWith" xml:space="preserve">
+    <value>で囲む…</value>
+  </data>
+  <data name="Editor_Surround_Block" xml:space="preserve">
+    <value>{} ブロック</value>
+  </data>
+  <data name="Editor_Refactor_NoSymbol" xml:space="preserve">
+    <value>カーソル位置に名前を変更可能なシンボルが見つかりませんでした。</value>
+  </data>
+  <data name="Editor_Refactor_UnsupportedSymbol" xml:space="preserve">
+    <value>このシンボルは、UndertaleStringを変更しても名前を変更することはできません。</value>
+  </data>
+  <data name="Editor_Refactor_InvalidName" xml:space="preserve">
+    <value>"{0}" は有効な識別子ではありません。</value>
+  </data>
+  <data name="Editor_Refactor_NameExists" xml:space="preserve">
+    <value>"{0}" という名前のスクリプトは既に存在しています。</value>
+  </data>
+  <data name="Editor_Script_NoSelection" xml:space="preserve">
+    <value>最初にカプセル化するコードを選択します。</value>
+  </data>
+  <data name="Editor_Script_NameTitle" xml:space="preserve">
+    <value>スクリプトとしてカプセル化</value>
+  </data>
+  <data name="Editor_Script_NameLabel" xml:space="preserve">
+    <value>新しいスクリプト名:</value>
+  </data>
+  <data name="Editor_Convert_Error" xml:space="preserve">
+    <value>コードを変換できません: {0}</value>
+  </data>
+  <data name="Editor_Snippets" xml:space="preserve">
+    <value>スニペット</value>
+  </data>
+  <data name="Editor_Snippets_Manage" xml:space="preserve">
+    <value>スニペットの管理...</value>
+  </data>
+  <data name="Sn_Title" xml:space="preserve">
+    <value>スニペット</value>
+  </data>
+  <data name="Sn_Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Sn_Shortcut" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="Sn_ShortcutHint" xml:space="preserve">
+    <value>ボックスをクリックし、キーの組み合わせ(例えば Ctrl+Alt+S)を押します。 バックスペースはクリアします。</value>
+  </data>
+  <data name="Sn_Body" xml:space="preserve">
+    <value>スニペットコード(GML)</value>
+  </data>
+  <data name="Sn_New" xml:space="preserve">
+    <value>新規</value>
+  </data>
+  <data name="Sn_Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Sn_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Sn_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Sn_DefaultName" xml:space="preserve">
+    <value>スニペット</value>
+  </data>
+  <data name="Sn_Saved" xml:space="preserve">
+    <value>スニペット保存。</value>
+  </data>
+  <data name="Sn_Error_NameRequired" xml:space="preserve">
+    <value>スニペットの名前は空にすることはできません。</value>
+  </data>
+  <data name="Sn_Error_DuplicateName" xml:space="preserve">
+    <value>"{0}" という名前のスニペットは既に存在しています。</value>
+  </data>
+  <data name="Sn_Error_InvalidShortcut" xml:space="preserve">
+    <value>"{0}" は有効なショートカットではありません。</value>
+  </data>
+  <data name="Sn_Error_DuplicateShortcut" xml:space="preserve">
+    <value>ショートカット {0} は別のスニペットによって既に使用されます。</value>
+  </data>
+  <data name="Sn_Error_ModifierRequired" xml:space="preserve">
+    <value>ショートカットには、キーが機能キーでない限り、CtrlまたはAltを含む必要があります。</value>
+  </data>
+  <data name="Sn_Error_Conflict" xml:space="preserve">
+    <value>ショートカット {0} は、既存のエディタショートカットと競合します。</value>
+  </data>
+  <data name="Menu_Tools_CompareDataFiles" xml:space="preserve">
+    <value>データファイルを比較...</value>
+  </data>
+  <data name="Menu_Tools_ApplyDataFilePatch" xml:space="preserve">
+    <value>データファイルパッチを適用…</value>
+  </data>
+  <data name="Compare_Title" xml:space="preserve">
+    <value>データファイルの比較</value>
+  </data>
+  <data name="Compare_Base" xml:space="preserve">
+    <value>ベース: {0}</value>
+  </data>
+  <data name="Compare_Compare" xml:space="preserve">
+    <value>比較: {0}</value>
+  </data>
+  <data name="Compare_BaseCurrent" xml:space="preserve">
+    <value>現在のデータ(未保存)</value>
+  </data>
+  <data name="Compare_Browse" xml:space="preserve">
+    <value>参照...</value>
+  </data>
+  <data name="Compare_SelectFile" xml:space="preserve">
+    <value>比較するデータファイルを選択します</value>
+  </data>
+  <data name="Compare_Warnings" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Compare_SavePatch" xml:space="preserve">
+    <value>パッチを保存...</value>
+  </data>
+  <data name="Compare_SavePatchDialogTitle" xml:space="preserve">
+    <value>データファイルパッチを保存</value>
+  </data>
+  <data name="Compare_SavingPatch" xml:space="preserve">
+    <value>パッチを保存しています...</value>
+  </data>
+  <data name="Compare_PatchSaved" xml:space="preserve">
+    <value>パッチ保存 ({0} を追加, {1} 削除, {2} 変更)。</value>
+  </data>
+  <data name="Compare_PatchSaveFailed" xml:space="preserve">
+    <value>パッチを保存できません: {0}</value>
+  </data>
+  <data name="Compare_FilterByName" xml:space="preserve">
+    <value>名前で絞り込む</value>
+  </data>
+  <data name="Compare_StatusDifferences" xml:space="preserve">
+    <value>差異</value>
+  </data>
+  <data name="Compare_StatusAll" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Compare_StatusAdded" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Compare_StatusRemoved" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Compare_StatusChanged" xml:space="preserve">
+    <value>変更内容</value>
+  </data>
+  <data name="Compare_StatusUnchanged" xml:space="preserve">
+    <value>変更なし</value>
+  </data>
+  <data name="Compare_StatusHeader" xml:space="preserve">
+    <value>状態</value>
+  </data>
+  <data name="Compare_ResourcesCount" xml:space="preserve">
+    <value>{0} リソース</value>
+  </data>
+  <data name="Compare_SelectedCount" xml:space="preserve">
+    <value>{0} 選択</value>
+  </data>
+  <data name="Compare_ClearSelection" xml:space="preserve">
+    <value>選択を解除</value>
+  </data>
+  <data name="Compare_ExportStructuredDiff" xml:space="preserve">
+    <value>エクスポート構造の差分...</value>
+  </data>
+  <data name="Compare_MergeSelected" xml:space="preserve">
+    <value>選択を結合...</value>
+  </data>
+  <data name="Compare_DeleteRemoved" xml:space="preserve">
+    <value>削除されたリソースを削除します</value>
+  </data>
+  <data name="Compare_PropertiesTab" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="Compare_GmlDiffTab" xml:space="preserve">
+    <value>GMLの差分</value>
+  </data>
+  <data name="Compare_BaseValue" xml:space="preserve">
+    <value>ベース</value>
+  </data>
+  <data name="Compare_CompareValue" xml:space="preserve">
+    <value>比較する</value>
+  </data>
+  <data name="Compare_DetailsHint" xml:space="preserve">
+    <value>リソースを選択して詳細を見る</value>
+  </data>
+  <data name="Compare_Loading" xml:space="preserve">
+    <value>{0}を読み込み中...</value>
+  </data>
+  <data name="Compare_Comparing" xml:space="preserve">
+    <value>{0}と比較しています…</value>
+  </data>
+  <data name="Compare_Finishing" xml:space="preserve">
+    <value>終了しています…</value>
+  </data>
+  <data name="Compare_Done" xml:space="preserve">
+    <value>完了: {0} を追加、{1} を削除、{2} 変更、{3} は変更なし。</value>
+  </data>
+  <data name="Compare_Cancelled" xml:space="preserve">
+    <value>比較はキャンセルされました。</value>
+  </data>
+  <data name="Compare_ComparisonFailed" xml:space="preserve">
+    <value>比較に失敗しました：{0}</value>
+  </data>
+  <data name="Compare_PropertyComparisonFailed" xml:space="preserve">
+    <value>プロパティの比較に失敗しました: {0}</value>
+  </data>
+  <data name="Compare_CodeComparisonFailed" xml:space="preserve">
+    <value>コードの比較に失敗しました: {0}</value>
+  </data>
+  <data name="Compare_OnlyInCompare" xml:space="preserve">
+    <value>このリソースは、比較したファイルにのみ存在します。</value>
+  </data>
+  <data name="Compare_OnlyInBase" xml:space="preserve">
+    <value>このリソースはベースファイルにのみ存在します。</value>
+  </data>
+  <data name="Compare_NoPropertyDifferences" xml:space="preserve">
+    <value>プロパティの違いはありません。</value>
+  </data>
+  <data name="Compare_Truncated" xml:space="preserve">
+    <value>最初の {0} の違いのみが表示されます。</value>
+  </data>
+  <data name="Compare_SubCodeDisassembly" xml:space="preserve">
+    <value>バイトコードの逆アセンブリとして、匿名関数のエントリが比較されます。</value>
+  </data>
+  <data name="Compare_DecompileFailed" xml:space="preserve">
+    <value>逆コンパイルに失敗しました。アセンブリコードを表示します。</value>
+  </data>
+  <data name="Compare_NoTextDifference" xml:space="preserve">
+    <value>逆コンパイル後のテキストに違いは見られません（バイトコードのレイアウトは異なる場合があります）。</value>
+  </data>
+  <data name="Compare_CodeMetadataInProperties" xml:space="preserve">
+    <value>コードのメタデータの違いは、「プロパティ」タブに一覧表示されます。</value>
+  </data>
+  <data name="Compare_NoDifferences" xml:space="preserve">
+    <value>違いなし</value>
+  </data>
+  <data name="Compare_NothingToExport" xml:space="preserve">
+    <value>エクスポートには違いはありません。</value>
+  </data>
+  <data name="Compare_ExportDialogTitle" xml:space="preserve">
+    <value>構造化された差分を保存する</value>
+  </data>
+  <data name="Compare_Exporting" xml:space="preserve">
+    <value>エクスポート構造の差分...</value>
+  </data>
+  <data name="Compare_ExportDone" xml:space="preserve">
+    <value>構造化された差分は保存しました。</value>
+  </data>
+  <data name="Compare_ExportFailed" xml:space="preserve">
+    <value>構造化された差分データのエクスポートに失敗しました: {0}</value>
+  </data>
+  <data name="Compare_MergeConfirmTitle" xml:space="preserve">
+    <value>結合の違い</value>
+  </data>
+  <data name="Compare_MergeConfirm" xml:space="preserve">
+    <value>{0} のリソースを現在のデータファイルに統合しますか？これにより、開いているデータが変更されます。変更内容を保持するには、その後データを保存してください。</value>
+  </data>
+  <data name="Compare_MergeNothing" xml:space="preserve">
+    <value>結合するリソースとして、追加、変更、または削除されたリソースを少なくとも1つ選択してください。</value>
+  </data>
+  <data name="Compare_MergeUnsupported" xml:space="preserve">
+    <value>{0}のリソースは結合に対応していないため、スキップされました。</value>
+  </data>
+  <data name="Compare_MergeResult" xml:space="preserve">
+    <value>結合が完了しました：{0} がインポートされ、{1} が上書きされ、{2} が削除され、{3} の警告、{4} のエラーが発生しました。</value>
+  </data>
+  <data name="Compare_MergeFailed" xml:space="preserve">
+    <value>結合に失敗しました: {0}</value>
+  </data>
+  <data name="Compare_Merging" xml:space="preserve">
+    <value>選択したリソースを統合しています...</value>
+  </data>
+  <data name="Compare_DeleteRemovedWarning" xml:space="preserve">
+    <value>削除されたリソースは現在のデータから削除されますが、未解決の参照が残る可能性があります。</value>
+  </data>
+  <data name="Compare_OpenDataFirst" xml:space="preserve">
+    <value>データファイルを比較する前にデータファイルを開きます。</value>
+  </data>
+  <data name="Compare_AllResources" xml:space="preserve">
+    <value>すべてのリソース</value>
+  </data>
+  <data name="Compare_Cat_Sequences" xml:space="preserve">
+    <value>シーケンス</value>
+  </data>
+  <data name="Compare_Cat_FilterEffects" xml:space="preserve">
+    <value>フィルター効果</value>
+  </data>
+  <data name="Compare_Cat_UINodes" xml:space="preserve">
+    <value>UIノード</value>
+  </data>
+  <data name="Msg_AutoSaveFailed" xml:space="preserve">
+    <value>自動保存に失敗しました：{0}</value>
+  </data>
+  <data name="Msg_AutoSaved" xml:space="preserve">
+    <value>自動保存されました {0}</value>
+  </data>
+  <data name="Settings_AutoSaveProject" xml:space="preserve">
+    <value>プロジェクトの変更内容を自動保存する</value>
+  </data>
+  <data name="Settings_AutoSaveProjectToolTip" xml:space="preserve">
+    <value>プロジェクトアセットへの編集内容が自動的にプロジェクトフォルダに書き込まれるため、クラッシュや強制終了が発生しても、保存されていない作業内容が失われることはありません。変更されたアセットのみが書き込まれ、保存はバックグラウンドで行われます。</value>
+  </data>
+  <data name="Settings_AutoSaveProjectInterval" xml:space="preserve">
+    <value>自動保存間隔(秒)</value>
+  </data>
+  <data name="Settings_AutoSaveProjectIntervalToolTip" xml:space="preserve">
+    <value>プロジェクトの自動保存間隔（秒）。30～3600以外の値は制限されます。</value>
+  </data>
+  <data name="Menu_Tools_OpenInExternalEditor" xml:space="preserve">
+    <value>外部エディタで選択したアセットを開く</value>
+  </data>
+  <data name="Msg_ExternalEditorFailed" xml:space="preserve">
+    <value>外部エディタを開くことができませんでした: {0}</value>
+  </data>
+  <data name="Msg_ExternalEditorNotSaved" xml:space="preserve">
+    <value>このアセットはファイルとして保存されません。 プロジェクトを最初に保存します。</value>
+  </data>
+  <data name="Settings_UiTouchMode" xml:space="preserve">
+    <value>タッチ操作に適したUI</value>
+  </data>
+  <data name="Settings_UiTouchMode_ToolTip" xml:space="preserve">
+    <value>ボタン、タブ、入力フィールドを拡大し、タッチ入力が正確に行えるようにします。</value>
+  </data>
+  <data name="Editor_Surround_For" xml:space="preserve">
+    <value>for</value>
+  </data>
+  <data name="Editor_Surround_While" xml:space="preserve">
+    <value>while</value>
+  </data>
+  <data name="Editor_Surround_Repeat" xml:space="preserve">
+    <value>リピート</value>
+  </data>
+  <data name="Editor_Surround_With" xml:space="preserve">
+    <value>with</value>
+  </data>
+  <data name="Editor_Surround_Until" xml:space="preserve">
+    <value>do … until</value>
+  </data>
+  <data name="Editor_Surround_If" xml:space="preserve">
+    <value>if</value>
   </data>
 </root>
