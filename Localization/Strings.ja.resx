@@ -1058,7 +1058,7 @@
     <value>センサー</value>
   </data>
   <data name="Editor_GameObj_CollisionShape" xml:space="preserve">
-    <value>衝突形状</value>
+    <value>コリジョン形状</value>
   </data>
   <data name="Editor_GameObj_Physics" xml:space="preserve">
     <value>物理</value>
@@ -3835,7 +3835,7 @@ UndertaleModTool はこれを平均化して処理します。
     <value>センサーか</value>
   </data>
   <data name="Editor_CollisionShape" xml:space="preserve">
-    <value>衝突形状</value>
+    <value>コリジョン形状</value>
   </data>
   <data name="Editor_Physics" xml:space="preserve">
     <value>物理</value>
@@ -3943,7 +3943,7 @@ UndertaleModTool はこれを平均化して処理します。
     <value>すべてのフレームをエクスポート（Spine スプライトの場合は Spine データ）</value>
   </data>
   <data name="Editor_CollisionMasks" xml:space="preserve">
-    <value>衝突マスク</value>
+    <value>コリジョンマスク</value>
   </data>
   <data name="Editor_InvalidMaskData" xml:space="preserve">
     <value>不正なマスクデータです！</value>
@@ -4321,7 +4321,7 @@ UndertaleModTool はこれを平均化して処理します。
     <value>コード</value>
   </data>
   <data name="Editor_CollisionMask" xml:space="preserve">
-    <value>衝突マスク</value>
+    <value>コリジョンマスク</value>
   </data>
   <data name="Editor_Content" xml:space="preserve">
     <value>内容</value>
@@ -5537,7 +5537,7 @@ GitHub で報告してください。
     <value>マスク</value>
   </data>
   <data name="Common_CollisionMaskEntry" xml:space="preserve">
-    <value>(衝突マスク項目)</value>
+    <value>(コリジョンマスク項目)</value>
   </data>
   <data name="Common_CopyName" xml:space="preserve">
     <value>名前をコピー</value>
@@ -6320,10 +6320,10 @@ GitHub で報告してください。
     <value>エラー: ファイル「{0}」を作成できませんでした</value>
   </data>
   <data name="Msg_ImportCollisionMaskData" xml:space="preserve">
-    <value>衝突マスクデータをインポート</value>
+    <value>コリジョンマスクデータをインポート</value>
   </data>
   <data name="Msg_ExportCollisionMaskData" xml:space="preserve">
-    <value>衝突マスクデータをエクスポート</value>
+    <value>コリジョンマスクデータをエクスポート</value>
   </data>
   <data name="Msg_SaveImageTitle" xml:space="preserve">
     <value>画像を保存</value>
@@ -6365,7 +6365,7 @@ GitHub で報告してください。
     <value>アセンブリをインポート...</value>
   </data>
   <data name="Menu_Import_Masks" xml:space="preserve">
-    <value>衝突マスクをインポート...</value>
+    <value>コリジョンマスクをインポート...</value>
   </data>
   <data name="Menu_Import_Shaders" xml:space="preserve">
     <value>シェーダーをインポート...</value>
@@ -6395,7 +6395,7 @@ GitHub で報告してください。
     <value>すべてのタイルセットをエクスポート...</value>
   </data>
   <data name="Menu_Export_AllMasks" xml:space="preserve">
-    <value>すべての衝突マスクをエクスポート...</value>
+    <value>すべてのコリジョンマスクをエクスポート...</value>
   </data>
   <data name="Menu_Export_AllEmbeddedTextures" xml:space="preserve">
     <value>すべての埋め込みテクスチャをエクスポート...</value>
@@ -6931,7 +6931,7 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
     <value>変数タイプのすべてのコードをプリスキャン</value>
   </data>
   <data name="GML_PreScanAllCodeForTypes_Tooltip" xml:space="preserve">
-    <value>有効な場合、データファイルが開いたら、すべてのコードエントリが一度に解析されます。そのため、コードエントリが最初に解読されるかに関わらず、推論変数タイプが利用できます。 これにより、スタートアップでの余分な作業のコストで、開口順序の独立性でリソースの名前の拡張を行います.</value>
+    <value>有効な場合、データファイルが開いたら、すべてのコードエントリが一度に解析されます。そのため、コードエントリが最初に解読されるかに関わらず、推論変数タイプが利用できます。 これにより、スタートアップでの余分な作業のコストで、開口順序の独立性でリソースの名前の拡張を行います。</value>
   </data>
   <data name="Patch_Title" xml:space="preserve">
     <value>データファイルパッチを適用</value>
