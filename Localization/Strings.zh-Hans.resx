@@ -7324,6 +7324,12 @@ UndertaleModTool的32位（x86）版本已过时。</value>
   <data name="Editor_Snippets_Manage" xml:space="preserve">
     <value>管理代码片段...</value>
   </data>
+  <data name="Editor_QmSnippets" xml:space="preserve">
+    <value>QmData / QmLua 模板</value>
+  </data>
+  <data name="Editor_QmSnippets_ToolTip" xml:space="preserve">
+    <value>插入 qmdata / qmlua 高性能对象与路径语法糖优化模板</value>
+  </data>
   <data name="Sn_Title" xml:space="preserve">
     <value>代码片段</value>
   </data>
@@ -7611,5 +7617,31 @@ UndertaleModTool的32位（x86）版本已过时。</value>
   </data>
   <data name="Settings_UiTouchMode_ToolTip" xml:space="preserve">
     <value>增大按钮、标签页和输入框的点击区域，方便触屏操作。</value>
+  </data>
+  <data name="Settings_EnableQmSugar" xml:space="preserve">
+    <value>QmData / QmLua 专用语法糖</value>
+  </data>
+  <data name="Settings_EnableQmSugar_ToolTip" xml:space="preserve">
+    <value>允许在 GML 中使用 @.path / @[...] 路径字面量以及 qm.method / ql.method 调用。关闭后按普通 GML 编译源码。</value>
+  </data>
+  <data name="Menu_Tools_InstallQmSupport" xml:space="preserve">
+    <value>一键安装 QmData + QmLua 到 data.win...</value>
+  </data>
+  <data name="Menu_Tools_InstallQmSupport_ToolTip" xml:space="preserve">
+    <value>导入全部 qmdata/qmlua GML 脚本，创建持久 QmBridgeLayer 对象，并把匹配架构的 Windows DLL 部署到 data.win 同目录。</value>
+  </data>
+  <data name="Msg_QmInstallConfirm" xml:space="preserve">
+    <value>确认向当前 data.win 安装 qmdata 和 qmlua？
+将添加 {0} 个包装脚本、QmBridgeLayer 对象，并把 qmdata.dll/qmlua.dll 复制到 data.win 所在目录。</value>
+  </data>
+  <data name="Msg_QmInstallDone" xml:space="preserve">
+    <value>QmData / QmLua 安装成功。
+{0}</value>
+  </data>
+  <data name="Msg_QmInstallFailed" xml:space="preserve">
+    <value>安装 QmData / QmLua 失败：{0}</value>
+  </data>
+  <data name="Msg_QmInstallNoData" xml:space="preserve">
+    <value>请先打开 data.win 文件。</value>
   </data>
 </root>
