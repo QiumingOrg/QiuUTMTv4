@@ -773,7 +773,7 @@
     <value>バイトコードのバージョン</value>
   </data>
   <data name="Editor_FileName" xml:space="preserve">
-    <value>ファイルネーム</value>
+    <value>ファイル名</value>
   </data>
   <data name="Editor_Config" xml:space="preserve">
     <value>設定</value>
@@ -1058,7 +1058,7 @@
     <value>センサー</value>
   </data>
   <data name="Editor_GameObj_CollisionShape" xml:space="preserve">
-    <value>衝突形状</value>
+    <value>コリジョン形状</value>
   </data>
   <data name="Editor_GameObj_Physics" xml:space="preserve">
     <value>物理</value>
@@ -3835,7 +3835,7 @@ UndertaleModTool はこれを平均化して処理します。
     <value>センサーか</value>
   </data>
   <data name="Editor_CollisionShape" xml:space="preserve">
-    <value>衝突形状</value>
+    <value>コリジョン形状</value>
   </data>
   <data name="Editor_Physics" xml:space="preserve">
     <value>物理</value>
@@ -3943,7 +3943,7 @@ UndertaleModTool はこれを平均化して処理します。
     <value>すべてのフレームをエクスポート（Spine スプライトの場合は Spine データ）</value>
   </data>
   <data name="Editor_CollisionMasks" xml:space="preserve">
-    <value>衝突マスク</value>
+    <value>コリジョンマスク</value>
   </data>
   <data name="Editor_InvalidMaskData" xml:space="preserve">
     <value>不正なマスクデータです！</value>
@@ -4321,7 +4321,7 @@ UndertaleModTool はこれを平均化して処理します。
     <value>コード</value>
   </data>
   <data name="Editor_CollisionMask" xml:space="preserve">
-    <value>衝突マスク</value>
+    <value>コリジョンマスク</value>
   </data>
   <data name="Editor_Content" xml:space="preserve">
     <value>内容</value>
@@ -5537,7 +5537,7 @@ GitHub で報告してください。
     <value>マスク</value>
   </data>
   <data name="Common_CollisionMaskEntry" xml:space="preserve">
-    <value>(衝突マスク項目)</value>
+    <value>(コリジョンマスク項目)</value>
   </data>
   <data name="Common_CopyName" xml:space="preserve">
     <value>名前をコピー</value>
@@ -6320,10 +6320,10 @@ GitHub で報告してください。
     <value>エラー: ファイル「{0}」を作成できませんでした</value>
   </data>
   <data name="Msg_ImportCollisionMaskData" xml:space="preserve">
-    <value>衝突マスクデータをインポート</value>
+    <value>コリジョンマスクデータをインポート</value>
   </data>
   <data name="Msg_ExportCollisionMaskData" xml:space="preserve">
-    <value>衝突マスクデータをエクスポート</value>
+    <value>コリジョンマスクデータをエクスポート</value>
   </data>
   <data name="Msg_SaveImageTitle" xml:space="preserve">
     <value>画像を保存</value>
@@ -6365,7 +6365,7 @@ GitHub で報告してください。
     <value>アセンブリをインポート...</value>
   </data>
   <data name="Menu_Import_Masks" xml:space="preserve">
-    <value>衝突マスクをインポート...</value>
+    <value>コリジョンマスクをインポート...</value>
   </data>
   <data name="Menu_Import_Shaders" xml:space="preserve">
     <value>シェーダーをインポート...</value>
@@ -6395,7 +6395,7 @@ GitHub で報告してください。
     <value>すべてのタイルセットをエクスポート...</value>
   </data>
   <data name="Menu_Export_AllMasks" xml:space="preserve">
-    <value>すべての衝突マスクをエクスポート...</value>
+    <value>すべてのコリジョンマスクをエクスポート...</value>
   </data>
   <data name="Menu_Export_AllEmbeddedTextures" xml:space="preserve">
     <value>すべての埋め込みテクスチャをエクスポート...</value>
@@ -6548,7 +6548,7 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
     <value>GitHubは、直接アップデートをダウンロードします。 MirrorChyanはCDNで安定したリリースをミラーリングし、CDKをダウンロードする必要があります。 Nightlyビルドは、GitHubから常にダウンロードされます.</value>
   </data>
   <data name="Settings_UpdateSourceMirrorChyan" xml:space="preserve">
-    <value>MirrorChyan (Mirrorちゃん)</value>
+    <value>(Mirror酱)</value>
   </data>
   <data name="Settings_MirrorChyanCdkToolTip" xml:space="preserve">
     <value>MirrorChyanから安定したリリースをダウンロードするのに使用されるアクティベーションキー。 ローカル設定ファイルに保存され、MirrorChyan API以外の場所で送信されることはありません.</value>
@@ -6576,5 +6576,1039 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
 代わりに新しいサブフォルダにプロジェクトを作成しますか?
 
 {0}</value>
+  </data>
+  <data name="Settings_UpdateSourceGitHub" xml:space="preserve">
+    <value>Github</value>
+  </data>
+  <data name="Settings_MirrorChyanCdk" xml:space="preserve">
+    <value>MirrorChyanCDK</value>
+  </data>
+  <data name="Settings_CodeEditorTheme" xml:space="preserve">
+    <value>コードエディターテーマ:</value>
+  </data>
+  <data name="Contributors_Title" xml:space="preserve">
+    <value>寄稿者および翻訳者</value>
+  </data>
+  <data name="Contributors_Description" xml:space="preserve">
+    <value>UndertaleModToolはボランティアによって運営されています。以下の公開ページには、コードの提供、バグの報告、ツールの翻訳、または変更点のレビューを行ったすべての方が掲載されています。</value>
+  </data>
+  <data name="Contributors_Fork" xml:space="preserve">
+    <value>コードの貢献者（このフォーク）</value>
+  </data>
+  <data name="Contributors_Upstream" xml:space="preserve">
+    <value>コードの貢献者（QiuUTMTv4 アップストリーム）</value>
+  </data>
+  <data name="Contributors_Translators" xml:space="preserve">
+    <value>翻訳者（Weblate）</value>
+  </data>
+  <data name="Tab_ShowAllOpenTabs" xml:space="preserve">
+    <value>開いているタブをすべて表示する</value>
+  </data>
+  <data name="ImportGraphics_OriginTopLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="ImportGraphics_OriginTopCenter" xml:space="preserve">
+    <value>中央上部</value>
+  </data>
+  <data name="ImportGraphics_OriginTopRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="ImportGraphics_OriginCenterLeft" xml:space="preserve">
+    <value>中央の左</value>
+  </data>
+  <data name="ImportGraphics_OriginCenter" xml:space="preserve">
+    <value>中央</value>
+  </data>
+  <data name="ImportGraphics_OriginCenterRight" xml:space="preserve">
+    <value>中央の右</value>
+  </data>
+  <data name="ImportGraphics_OriginBottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="ImportGraphics_OriginBottomCenter" xml:space="preserve">
+    <value>下部中央</value>
+  </data>
+  <data name="ImportGraphics_OriginBottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="ImportGraphics_FramesPerSecond" xml:space="preserve">
+    <value>秒あたりのフレーム</value>
+  </data>
+  <data name="ImportGraphics_FramesPerGameFrame" xml:space="preserve">
+    <value>ゲームフレームごとのフレーム</value>
+  </data>
+  <data name="Editor_ShowChildrenGameObjects" xml:space="preserve">
+    <value>子のゲームオブジェクトを表示する</value>
+  </data>
+  <data name="Editor_RemoveAction" xml:space="preserve">
+    <value>アクションを削除</value>
+  </data>
+  <data name="Editor_NoChildrenFound" xml:space="preserve">
+    <value>(子が見つかりませんでした)</value>
+  </data>
+  <data name="Editor_RemoveScript" xml:space="preserve">
+    <value>スクリプトを削除</value>
+  </data>
+  <data name="Editor_ShaderEditingWarning" xml:space="preserve">
+    <value>警告: 上記のフィールドでシェーダーデータを直接編集することは推奨されません。バイナリ形式でデータをコンパイルします。 代わりに、シェーダーのインポート/エクスポートスクリプトを使用して、既存のゲーム間でシェーダーを移動するか、プロジェクトシステムを使用して同じようにします.</value>
+  </data>
+  <data name="Msg_ShaderEditorNotFoundLoad" xml:space="preserve">
+    <value>シェーダープロパティの1つのコードをロードできません - エディタが見つかりません?</value>
+  </data>
+  <data name="Msg_ShaderSourceNullLoad" xml:space="preserve">
+    <value>シェーダープロパティの1つのコードをロードできません - ソース文字列オブジェクトはnullです.</value>
+  </data>
+  <data name="Msg_ShaderEditorNotFoundSave" xml:space="preserve">
+    <value>変更が保存されていない - エディタが見つかりませんでしたか?</value>
+  </data>
+  <data name="Msg_ShaderSourceNullSave" xml:space="preserve">
+    <value>変更は保存されなかった - ソース文字列オブジェクトはnullです.</value>
+  </data>
+  <data name="Msg_CancelTilemapChanges" xml:space="preserve">
+    <value>タイルマップの変更をキャンセルしますか?</value>
+  </data>
+  <data name="Msg_UnknownAudioFileType" xml:space="preserve">
+    <value>不明なファイルタイプ.</value>
+  </data>
+  <data name="Msg_CannotFindSelectedGlyph" xml:space="preserve">
+    <value>選択したグリフが見つかりません.</value>
+  </data>
+  <data name="Glyph_EditHelp" xml:space="preserve">
+    <value>1) 選択する非アクティブな矩形をダブルクリックします。
+2) 選択した矩形を矢印キー(ヘリドシフト - サイズ)で移動できます。
+3) 空のグリフなら、目的の領域にマウスをドラッグします.</value>
+  </data>
+  <data name="UI_AddFlexPanel" xml:space="preserve">
+    <value>フレックスパネルの追加</value>
+  </data>
+  <data name="UI_AddGameObject" xml:space="preserve">
+    <value>ゲームオブジェクトの追加</value>
+  </data>
+  <data name="UI_AddSequenceInstance" xml:space="preserve">
+    <value>シーケンスインスタンスを追加する</value>
+  </data>
+  <data name="UI_AddSpriteInstance" xml:space="preserve">
+    <value>スプライトインスタンスを追加する</value>
+  </data>
+  <data name="UI_AddTextItemInstance" xml:space="preserve">
+    <value>テキスト項目のインスタンスを追加する</value>
+  </data>
+  <data name="UI_AddEffectLayer" xml:space="preserve">
+    <value>エフェクトレイヤーを追加する</value>
+  </data>
+  <data name="Editor_Font_FontSizeEm" xml:space="preserve">
+    <value>フォントサイズ（em）</value>
+  </data>
+  <data name="Editor_Font_CodePoint" xml:space="preserve">
+    <value>コードポイント</value>
+  </data>
+  <data name="Editor_Image" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="Editor_Extension_ProductIdData" xml:space="preserve">
+    <value>製品IDデータ</value>
+  </data>
+  <data name="Common_Options" xml:space="preserve">
+    <value>オプション</value>
+  </data>
+  <data name="Menu_File_RunButterscotch" xml:space="preserve">
+    <value>Butterscotchと実行</value>
+  </data>
+  <data name="Menu_File_DebugButterscotch" xml:space="preserve">
+    <value>Butterscotchとデバッグ</value>
+  </data>
+  <data name="Settings_ShowButterscotchDebug" xml:space="preserve">
+    <value>Butterscotchのデバッグオプションを表示する</value>
+  </data>
+  <data name="Settings_ShowButterscotchDebug_Tooltip" xml:space="preserve">
+    <value>Butterscotch 埋め込まれたランナーとデバッガメニューエントリ ( UndertaleModTool.exe の横にある bsdbg.dll が必要です) を表示します。</value>
+  </data>
+  <data name="Settings_ButterscotchArchitecture" xml:space="preserve">
+    <value>Butterscotch ランタイム</value>
+  </data>
+  <data name="Settings_ButterscotchArchitecture_Tooltip" xml:space="preserve">
+    <value>Auto は、ゲームのネイティブ DLL から独立したデバッグホストを選択し、 UndertaleModTool プロセスアーキテクチャから選択します。 ホストは別のプロセスでゲームとデバッガを実行します。 InProcessは埋め込まれたランタイム(アンドロイド/トラブルシューティング)を保ちます。</value>
+  </data>
+  <data name="Settings_ButterscotchArch_InProcess" xml:space="preserve">
+    <value>組み込みデバッガ(現在のプロセス)</value>
+  </data>
+  <data name="Settings_ButterscotchArch_X64" xml:space="preserve">
+    <value>x64 独立ホスト</value>
+  </data>
+  <data name="Settings_ButterscotchArch_X86" xml:space="preserve">
+    <value>x86独立したホスト(32ビットゲーム)</value>
+  </data>
+  <data name="Settings_ButterscotchArch_Arm64" xml:space="preserve">
+    <value>ARM64 隔離ホスト</value>
+  </data>
+  <data name="Settings_ButterscotchExecutablePath" xml:space="preserve">
+    <value>Debugホスト実行可能</value>
+  </data>
+  <data name="Settings_ButterscotchExecutablePath_Tooltip" xml:space="preserve">
+    <value>オプション UndertaleModTool.exe の横と、ネイティブ/win-x64、ネイティブ/win-x86、またはネイティブ/win-arm64 の横にある検索に空のままにします。</value>
+  </data>
+  <data name="Msg_ButterscotchExternalDebugUnsupported" xml:space="preserve">
+    <value>このランタイムはデバッグをサポートしていません。</value>
+  </data>
+  <data name="Msg_ButterscotchExternalAlreadyRunning" xml:space="preserve">
+    <value>外部の Butterscotch インスタンスは既に実行中です。 別のものを始める前に閉じます。</value>
+  </data>
+  <data name="Msg_ButterscotchSaveBeforeRun" xml:space="preserve">
+    <value>Butterscotchを実行する前にデータを保存します。</value>
+  </data>
+  <data name="Msg_ButterscotchEmbeddedUnsupported" xml:space="preserve">
+    <value>埋め込まれた Butterscotch デバッガは、 UndertaleModTool プロセスアーキテクチャ (x64 または x86) に一致するネイティブ bsdbg.dll が必要です。 ツール/ビルド-bsdbg.ps1 でビルドするか、設定の外部アーキテクチャを選択します。</value>
+  </data>
+  <data name="Debug_Panel_Title" xml:space="preserve">
+    <value>Butterscotchデバッグ</value>
+  </data>
+  <data name="Debug_Panel_Status_NoSession" xml:space="preserve">
+    <value>Butterscotch セッションなし</value>
+  </data>
+  <data name="Debug_Panel_Status_Running" xml:space="preserve">
+    <value>ランニング - フレーム {0}</value>
+  </data>
+  <data name="Debug_Panel_Status_Paused" xml:space="preserve">
+    <value>フレーム {0} ({1}) で一時停止しました</value>
+  </data>
+  <data name="Debug_Panel_Status_FrameBoundary" xml:space="preserve">
+    <value>フレーム境界</value>
+  </data>
+  <data name="Menu_File_ShowDebugLog" xml:space="preserve">
+    <value>デバッグログを表示</value>
+  </data>
+  <data name="Settings_ButterscotchArch_Auto" xml:space="preserve">
+    <value>自動(隔離されたホスト)</value>
+  </data>
+  <data name="Debug_Panel_Execution" xml:space="preserve">
+    <value>導入事例</value>
+  </data>
+  <data name="Debug_Panel_Tools" xml:space="preserve">
+    <value>診断</value>
+  </data>
+  <data name="Debug_Continue" xml:space="preserve">
+    <value>続行</value>
+  </data>
+  <data name="Debug_Pause" xml:space="preserve">
+    <value>一時停止</value>
+  </data>
+  <data name="Debug_StepInto" xml:space="preserve">
+    <value>ステップへ</value>
+  </data>
+  <data name="Debug_StepOver" xml:space="preserve">
+    <value>ステップオーバー</value>
+  </data>
+  <data name="Debug_StepOut" xml:space="preserve">
+    <value>ステップアウト</value>
+  </data>
+  <data name="Debug_StepFrame" xml:space="preserve">
+    <value>ステップ フレーム</value>
+  </data>
+  <data name="Debug_Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Debug_HotReload" xml:space="preserve">
+    <value>ホットリロード</value>
+  </data>
+  <data name="Debug_Breakpoints" xml:space="preserve">
+    <value>ブレークポイント</value>
+  </data>
+  <data name="Debug_Variables" xml:space="preserve">
+    <value>変数</value>
+  </data>
+  <data name="Debug_Instances" xml:space="preserve">
+    <value>インスタンス</value>
+  </data>
+  <data name="Debug_CallStack" xml:space="preserve">
+    <value>コールスタック</value>
+  </data>
+  <data name="Debug_Output" xml:space="preserve">
+    <value>出力</value>
+  </data>
+  <data name="Debug_Output_Title" xml:space="preserve">
+    <value>デバッグ出力</value>
+  </data>
+  <data name="Debug_Log_Title" xml:space="preserve">
+    <value>デバッグログ</value>
+  </data>
+  <data name="Debug_Breakpoints_Title" xml:space="preserve">
+    <value>ブレークポイント</value>
+  </data>
+  <data name="Debug_Variables_Title" xml:space="preserve">
+    <value>デバッグ変数</value>
+  </data>
+  <data name="Debug_Instances_Title" xml:space="preserve">
+    <value>インスタンス</value>
+  </data>
+  <data name="Debug_CallStack_Title" xml:space="preserve">
+    <value>コールスタック</value>
+  </data>
+  <data name="Debug_Clear" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="Debug_ClearAll" xml:space="preserve">
+    <value>全てクリア</value>
+  </data>
+  <data name="Debug_Remove" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Debug_Refresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Debug_Variables_Scope" xml:space="preserve">
+    <value>範囲</value>
+  </data>
+  <data name="Debug_Variables_Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Debug_Variables_Value" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="Debug_Instances_Id" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="Debug_Instances_Object" xml:space="preserve">
+    <value>オブジェクト</value>
+  </data>
+  <data name="Debug_Instances_X" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="Debug_Instances_Y" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="Debug_Instances_Depth" xml:space="preserve">
+    <value>深度</value>
+  </data>
+  <data name="Settings_MirrorChyanPromoTitle" xml:space="preserve">
+    <value>MirrorChyanによるダウンロードの高速化</value>
+  </data>
+  <data name="Settings_MirrorChyanPromoDescription" xml:space="preserve">
+    <value>中国本土でより速く、より信頼できる MirrorChyan CDN によって安定した解放をダウンロードして下さい。 上記の MirrorChyan を選択し、CDK を入力して使用してください.</value>
+  </data>
+  <data name="Settings_MirrorChyanPromoButton" xml:space="preserve">
+    <value>もっと詳しく</value>
+  </data>
+  <data name="Msg_UpdateDialogTitle" xml:space="preserve">
+    <value>アップデートが利用可能です</value>
+  </data>
+  <data name="Msg_UpdateDialogTitleLatest" xml:space="preserve">
+    <value>最新の状態になっています</value>
+  </data>
+  <data name="Msg_UpdateDialogSubtitle" xml:space="preserve">
+    <value>UndertaleModToolの新しいバージョンの準備ができました。今すぐ更新しますか？</value>
+  </data>
+  <data name="Msg_UpdateDialogSubtitleLatest" xml:space="preserve">
+    <value>既に最新バージョンを利用しています。 再インストール可能です.</value>
+  </data>
+  <data name="Msg_UpdateDialogCurrentVersion" xml:space="preserve">
+    <value>現在のバージョン</value>
+  </data>
+  <data name="Msg_UpdateDialogLatestVersion" xml:space="preserve">
+    <value>最新バージョン</value>
+  </data>
+  <data name="Msg_UpdateDialogChangelog" xml:space="preserve">
+    <value>変更内容</value>
+  </data>
+  <data name="Msg_UpdateDialogNoChangelog" xml:space="preserve">
+    <value>このバージョンについては、変更履歴は提供されていません。</value>
+  </data>
+  <data name="Msg_UpdateDialogLater" xml:space="preserve">
+    <value>後で</value>
+  </data>
+  <data name="Msg_UpdateDialogUpdateNow" xml:space="preserve">
+    <value>今すぐ更新</value>
+  </data>
+  <data name="Msg_UpdateDialogReinstall" xml:space="preserve">
+    <value>再インストール</value>
+  </data>
+  <data name="GML_InferObjectIdFromMemberAccess" xml:space="preserve">
+    <value>メンバーアクセスからオブジェクトIDを継承</value>
+  </data>
+  <data name="GML_InferObjectIdFromMemberAccess_Tooltip" xml:space="preserve">
+    <value>有効にすると、メンバアクセス(例えば「enemy.hp」の「enemy」)の前に使われる変数は、オブジェクトアセット参照として扱われ、オブジェクト名に割り当てられた整数文字を拡張します。 会員アクセス前に、Sruucts やインスタンス ID も表示できるため、間違ったリテラルを拡張すると無効にできます.</value>
+  </data>
+  <data name="GML_PreScanAllCodeForTypes" xml:space="preserve">
+    <value>変数タイプのすべてのコードをプリスキャン</value>
+  </data>
+  <data name="GML_PreScanAllCodeForTypes_Tooltip" xml:space="preserve">
+    <value>有効な場合、データファイルが開いたら、すべてのコードエントリが一度に解析されます。そのため、コードエントリが最初に解読されるかに関わらず、推論変数タイプが利用できます。 これにより、スタートアップでの余分な作業のコストで、開口順序の独立性でリソースの名前の拡張を行います。</value>
+  </data>
+  <data name="Patch_Title" xml:space="preserve">
+    <value>データファイルパッチを適用</value>
+  </data>
+  <data name="Patch_SelectFile" xml:space="preserve">
+    <value>データファイルパッチを選択</value>
+  </data>
+  <data name="Patch_SelectBaseFile" xml:space="preserve">
+    <value>パッチを適用するためにベースデータファイルを選択します</value>
+  </data>
+  <data name="Patch_SelectOutputFile" xml:space="preserve">
+    <value>パッチされたデータファイルをそのまま保存</value>
+  </data>
+  <data name="Patch_SelectFiles" xml:space="preserve">
+    <value>差分ファイルを選択して適用します</value>
+  </data>
+  <data name="Patch_OrderTitle" xml:space="preserve">
+    <value>差分はオーダーを適用します</value>
+  </data>
+  <data name="Patch_OrderHint" xml:space="preserve">
+    <value>一番上から下までディフュースが適用されます。 ボタンで優先度を調整します.</value>
+  </data>
+  <data name="Patch_OrderAuto" xml:space="preserve">
+    <value>自動(MD5チェーン)</value>
+  </data>
+  <data name="Patch_OrderUp" xml:space="preserve">
+    <value>上に移動</value>
+  </data>
+  <data name="Patch_OrderDown" xml:space="preserve">
+    <value>下に移動</value>
+  </data>
+  <data name="Patch_ApplyButton" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="Patch_ChainItem" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Patch_Loading" xml:space="preserve">
+    <value>ベースデータファイルを読み込んでいます...</value>
+  </data>
+  <data name="Patch_Applying" xml:space="preserve">
+    <value>パッチを適用中...</value>
+  </data>
+  <data name="Patch_SavingOutput" xml:space="preserve">
+    <value>パッチされたデータファイルを保存中…</value>
+  </data>
+  <data name="Patch_DeleteRemovedQuestion" xml:space="preserve">
+    <value>ベースファイルにのみ存在するリソースを削除しますか？ これにより、未解決の参照が残る可能性があります。</value>
+  </data>
+  <data name="Patch_ApplyDone" xml:space="preserve">
+    <value>パッチ適用({0} インポート、{1} オーバーライド、{2} 削除、{3} 検証、{4} 不一致、{5} 未サポート)。</value>
+  </data>
+  <data name="Patch_ApplyFailed" xml:space="preserve">
+    <value>パッチの適用失敗: {0}</value>
+  </data>
+  <data name="Patch_OutputMd5" xml:space="preserve">
+    <value>出力 MD5: {0}</value>
+  </data>
+  <data name="Patch_OutputMd5Expected" xml:space="preserve">
+    <value>出力 MD5: {0} (パッチは {1} を予想します)</value>
+  </data>
+  <data name="Filter_PatchFiles" xml:space="preserve">
+    <value>QiuUMTの差分(*.qiuumtdiff)</value>
+  </data>
+  <data name="RefType_PatchFiles" xml:space="preserve">
+    <value>QiuUMTの差分(*.qiuumtdiff)</value>
+  </data>
+  <data name="Settings_ScriptNameDisplay" xml:space="preserve">
+    <value>スクリプト名の表示：</value>
+  </data>
+  <data name="Settings_ScriptNameDisplayToolTip" xml:space="preserve">
+    <value>スクリプトメニューにスクリプト名を表示する方法。 スクリプトは、ユーザスクリプトのようなファイル(@name と @name:&lt;locale&gt; の一番上にメタデータコメントを介して名前を提供できます.</value>
+  </data>
+  <data name="Settings_ScriptNameDisplayFileName" xml:space="preserve">
+    <value>ファイル名</value>
+  </data>
+  <data name="Settings_ScriptNameDisplayEnglish" xml:space="preserve">
+    <value>英語名</value>
+  </data>
+  <data name="Settings_ScriptNameDisplayLocalized" xml:space="preserve">
+    <value>ローカライズ名</value>
+  </data>
+  <data name="Menu_File_ImportFromYYMPS" xml:space="preserve">
+    <value>YYMPからのインポート...</value>
+  </data>
+  <data name="Dialog_ImportFromYYMPS" xml:space="preserve">
+    <value>YYMPsパッケージからリソースをインポート</value>
+  </data>
+  <data name="YYMPS_FileFilter" xml:space="preserve">
+    <value>GameMakerパッケージ(*.yymps)|*.ymps|全てのファイル|*.*</value>
+  </data>
+  <data name="Msg_ImportFromYYMPSError" xml:space="preserve">
+    <value>YYMPsからのインポートエラー：{0}</value>
+  </data>
+  <data name="Editor_SelectedFileProperties" xml:space="preserve">
+    <value>選択したファイルプロパティ</value>
+  </data>
+  <data name="Editor_SelectedFunctionProperties" xml:space="preserve">
+    <value>選択された関数のプロパティ</value>
+  </data>
+  <data name="Menu_File_RunWithDataProjectRunner" xml:space="preserve">
+    <value>データ/プロジェクトランナーで実行</value>
+  </data>
+  <data name="Menu_File_ClearAudioGroupCache" xml:space="preserve">
+    <value>オーディオグループのキャッシュをクリア</value>
+  </data>
+  <data name="Menu_Help_Contributors" xml:space="preserve">
+    <value>寄稿者および翻訳者</value>
+  </data>
+  <data name="UI_DrawSpace" xml:space="preserve">
+    <value>描画スペース</value>
+  </data>
+  <data name="UI_MinimumWidth" xml:space="preserve">
+    <value>最小幅</value>
+  </data>
+  <data name="UI_MinimumHeight" xml:space="preserve">
+    <value>最小高度</value>
+  </data>
+  <data name="UI_MaximumWidth" xml:space="preserve">
+    <value>最大幅</value>
+  </data>
+  <data name="UI_MaximumHeight" xml:space="preserve">
+    <value>最大高度</value>
+  </data>
+  <data name="UI_OffsetLeft" xml:space="preserve">
+    <value>左寄せ</value>
+  </data>
+  <data name="UI_OffsetRight" xml:space="preserve">
+    <value>右寄せ</value>
+  </data>
+  <data name="UI_OffsetTop" xml:space="preserve">
+    <value>上寄せ</value>
+  </data>
+  <data name="UI_OffsetBottom" xml:space="preserve">
+    <value>下寄せ</value>
+  </data>
+  <data name="UI_ClipsContents" xml:space="preserve">
+    <value>クリップコンテンツ</value>
+  </data>
+  <data name="UI_PositionType" xml:space="preserve">
+    <value>位置のタイプ</value>
+  </data>
+  <data name="UI_AlignSelf" xml:space="preserve">
+    <value>自己整列</value>
+  </data>
+  <data name="UI_MarginLeft" xml:space="preserve">
+    <value>左余白</value>
+  </data>
+  <data name="UI_MarginRight" xml:space="preserve">
+    <value>右余白</value>
+  </data>
+  <data name="UI_MarginTop" xml:space="preserve">
+    <value>上余白</value>
+  </data>
+  <data name="UI_MarginBottom" xml:space="preserve">
+    <value>下余白</value>
+  </data>
+  <data name="UI_FlexGrow" xml:space="preserve">
+    <value>屈曲を増加</value>
+  </data>
+  <data name="UI_FlexShrink" xml:space="preserve">
+    <value>屈曲の収縮</value>
+  </data>
+  <data name="UI_Anchor" xml:space="preserve">
+    <value>アンカー</value>
+  </data>
+  <data name="UI_StretchHeight" xml:space="preserve">
+    <value>伸長高度</value>
+  </data>
+  <data name="UI_TileH" xml:space="preserve">
+    <value>タイル H</value>
+  </data>
+  <data name="UI_TileV" xml:space="preserve">
+    <value>タイルV</value>
+  </data>
+  <data name="UI_KeepAspect" xml:space="preserve">
+    <value>側面をキープ</value>
+  </data>
+  <data name="UI_PositionXY" xml:space="preserve">
+    <value>位置 X/Y</value>
+  </data>
+  <data name="UI_ScaleXY" xml:space="preserve">
+    <value>スケールX/Y</value>
+  </data>
+  <data name="UI_AlignItems" xml:space="preserve">
+    <value>項目を揃える</value>
+  </data>
+  <data name="UI_FlexDirection" xml:space="preserve">
+    <value>屈曲方向</value>
+  </data>
+  <data name="UI_FlexWrap" xml:space="preserve">
+    <value>屈曲の改行</value>
+  </data>
+  <data name="UI_StretchWidth" xml:space="preserve">
+    <value>伸長の幅</value>
+  </data>
+  <data name="UI_AlignContent" xml:space="preserve">
+    <value>項目の内容</value>
+  </data>
+  <data name="UI_GapRow" xml:space="preserve">
+    <value>隙間の行</value>
+  </data>
+  <data name="UI_GapColumn" xml:space="preserve">
+    <value>隙間の列</value>
+  </data>
+  <data name="UI_PaddingLeft" xml:space="preserve">
+    <value>左揃え</value>
+  </data>
+  <data name="UI_PaddingRight" xml:space="preserve">
+    <value>右揃え</value>
+  </data>
+  <data name="UI_PaddingTop" xml:space="preserve">
+    <value>上揃え</value>
+  </data>
+  <data name="UI_PaddingBottom" xml:space="preserve">
+    <value>下揃え</value>
+  </data>
+  <data name="UI_JustifyContent" xml:space="preserve">
+    <value>コンテンツを両端揃えにする</value>
+  </data>
+  <data name="UI_LayoutDirection" xml:space="preserve">
+    <value>レイアウトの方向</value>
+  </data>
+  <data name="Room_MirrorX" xml:space="preserve">
+    <value>ミラー(X)</value>
+  </data>
+  <data name="Room_FlipY" xml:space="preserve">
+    <value>反転 (Y)</value>
+  </data>
+  <data name="Room_RotateZ" xml:space="preserve">
+    <value>回転(Z)</value>
+  </data>
+  <data name="Settings_ConfirmBeforeRunningScripts" xml:space="preserve">
+    <value>スクリプトを実行する前に確認</value>
+  </data>
+  <data name="Settings_ConfirmBeforeRunningScriptsToolTip" xml:space="preserve">
+    <value>スクリプトメニューから選択したスクリプトを実行する前に、確認ダイアログが表示されます。 Android でデフォルトで有効。</value>
+  </data>
+  <data name="Settings_AlwaysSaveProjectData" xml:space="preserve">
+    <value>プロジェクトの指定されたデータファイルに保存を常に保存</value>
+  </data>
+  <data name="Settings_EnableLocalizationStringPreview" xml:space="preserve">
+    <value>ローカライゼーション文字列のプレビューを有効にする</value>
+  </data>
+  <data name="Settings_EnableLocalizationStringPreviewToolTip" xml:space="preserve">
+    <value>有効にすると、UndertaleとDeltaruneのChapter1のデコンパイルコードがコメントとしてローカライズされた文字列のプレビューが表示されます。</value>
+  </data>
+  <data name="Common_Help" xml:space="preserve">
+    <value>ヘルプ</value>
+  </data>
+  <data name="Contributors_CodeFork" xml:space="preserve">
+    <value>コードの貢献者（このフォーク）</value>
+  </data>
+  <data name="Contributors_CodeUpstream" xml:space="preserve">
+    <value>コードの貢献者（QiuUTMTv4 アップストリーム）</value>
+  </data>
+  <data name="ImportGraphics_CanReplace" xml:space="preserve">
+    <value>置き換え可能</value>
+  </data>
+  <data name="ImportGraphics_DimensionMismatch" xml:space="preserve">
+    <value>次元の不一致</value>
+  </data>
+  <data name="ImportGraphics_FrameOutOfRange" xml:space="preserve">
+    <value>範囲のフレーム</value>
+  </data>
+  <data name="ImportGraphics_NewBackground" xml:space="preserve">
+    <value>新しい背景</value>
+  </data>
+  <data name="ImportGraphics_NewSprite" xml:space="preserve">
+    <value>新しいスプライト</value>
+  </data>
+  <data name="Room_ToggleTreeView" xml:space="preserve">
+    <value>ツリー表示の切り替え</value>
+  </data>
+  <data name="Room_ToggleProperties" xml:space="preserve">
+    <value>プロパティの表示/非表示を切り替える</value>
+  </data>
+  <data name="Room_SaveAsImage" xml:space="preserve">
+    <value>画像として保存</value>
+  </data>
+  <data name="Room_Lock" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="Room_SelectAnyLayer" xml:space="preserve">
+    <value>レイヤーを選択</value>
+  </data>
+  <data name="Room_Grid" xml:space="preserve">
+    <value>グリッド</value>
+  </data>
+  <data name="Room_Zoom" xml:space="preserve">
+    <value>ズーム</value>
+  </data>
+  <data name="Settings_UnknownEnumName" xml:space="preserve">
+    <value>未知の列の名前:</value>
+  </data>
+  <data name="Settings_UnknownEnumNameToolTip" xml:space="preserve">
+    <value>Integer 定数が既知の型なしで enum として検出されるとき、自動生成された enum 宣言に使用される名前(デフォルト: "UnknownEnum").</value>
+  </data>
+  <data name="Settings_UnknownEnumValuePattern" xml:space="preserve">
+    <value>未知のenum値の名前のパターン:</value>
+  </data>
+  <data name="Settings_UnknownEnumValuePatternToolTip" xml:space="preserve">
+    <value>生成された未知の列内の値のパターンを書式化します。 '{0}' は、 'Value {0}' が 'Value 0', 'Value 1'...' に置き換えられます。</value>
+  </data>
+  <data name="Settings_UnknownArgumentNamePattern" xml:space="preserve">
+    <value>未知の引数名のパターン:</value>
+  </data>
+  <data name="Settings_UnknownArgumentNamePatternToolTip" xml:space="preserve">
+    <value>Unnamed 引数のパターンを書式化します。 '{0}' は引数のインデックスに置換されます(例: 'arg{0}' は 'arg0', 'arg1'...)。</value>
+  </data>
+  <data name="GML_AroundEnums" xml:space="preserve">
+    <value>周囲の列</value>
+  </data>
+  <data name="GML_AroundEnums_Tooltip" xml:space="preserve">
+    <value>有効にすると、列の前後に空の行を追加します.</value>
+  </data>
+  <data name="Editor_Refactor" xml:space="preserve">
+    <value>リファクタ</value>
+  </data>
+  <data name="Editor_Refactor_Rename" xml:space="preserve">
+    <value>リネーム…</value>
+  </data>
+  <data name="Editor_Refactor_RenameTitle" xml:space="preserve">
+    <value>リネーム</value>
+  </data>
+  <data name="Editor_Refactor_RenamePrompt" xml:space="preserve">
+    <value>"{0}" の新しい名前:</value>
+  </data>
+  <data name="Editor_Refactor_EncapsulateAsScript" xml:space="preserve">
+    <value>スクリプトとしてカプセル化...</value>
+  </data>
+  <data name="Editor_Refactor_ConvertSwitchToIfElse" xml:space="preserve">
+    <value>If-elseチェーンへの変換</value>
+  </data>
+  <data name="Editor_Refactor_ConvertIfElseToSwitch" xml:space="preserve">
+    <value>スイッチケースチェーンへの変換</value>
+  </data>
+  <data name="Editor_SurroundWith" xml:space="preserve">
+    <value>で囲む…</value>
+  </data>
+  <data name="Editor_Surround_Block" xml:space="preserve">
+    <value>{} ブロック</value>
+  </data>
+  <data name="Editor_Refactor_NoSymbol" xml:space="preserve">
+    <value>カーソル位置に名前を変更可能なシンボルが見つかりませんでした。</value>
+  </data>
+  <data name="Editor_Refactor_UnsupportedSymbol" xml:space="preserve">
+    <value>このシンボルは、UndertaleStringを変更しても名前を変更することはできません。</value>
+  </data>
+  <data name="Editor_Refactor_InvalidName" xml:space="preserve">
+    <value>"{0}" は有効な識別子ではありません。</value>
+  </data>
+  <data name="Editor_Refactor_NameExists" xml:space="preserve">
+    <value>"{0}" という名前のスクリプトは既に存在しています。</value>
+  </data>
+  <data name="Editor_Script_NoSelection" xml:space="preserve">
+    <value>最初にカプセル化するコードを選択します。</value>
+  </data>
+  <data name="Editor_Script_NameTitle" xml:space="preserve">
+    <value>スクリプトとしてカプセル化</value>
+  </data>
+  <data name="Editor_Script_NameLabel" xml:space="preserve">
+    <value>新しいスクリプト名:</value>
+  </data>
+  <data name="Editor_Convert_Error" xml:space="preserve">
+    <value>コードを変換できません: {0}</value>
+  </data>
+  <data name="Editor_Snippets" xml:space="preserve">
+    <value>スニペット</value>
+  </data>
+  <data name="Editor_Snippets_Manage" xml:space="preserve">
+    <value>スニペットの管理...</value>
+  </data>
+  <data name="Sn_Title" xml:space="preserve">
+    <value>スニペット</value>
+  </data>
+  <data name="Sn_Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Sn_Shortcut" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="Sn_ShortcutHint" xml:space="preserve">
+    <value>ボックスをクリックし、キーの組み合わせ(例えば Ctrl+Alt+S)を押します。 バックスペースはクリアします。</value>
+  </data>
+  <data name="Sn_Body" xml:space="preserve">
+    <value>スニペットコード(GML)</value>
+  </data>
+  <data name="Sn_New" xml:space="preserve">
+    <value>新規</value>
+  </data>
+  <data name="Sn_Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Sn_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Sn_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Sn_DefaultName" xml:space="preserve">
+    <value>スニペット</value>
+  </data>
+  <data name="Sn_Saved" xml:space="preserve">
+    <value>スニペット保存。</value>
+  </data>
+  <data name="Sn_Error_NameRequired" xml:space="preserve">
+    <value>スニペットの名前は空にすることはできません。</value>
+  </data>
+  <data name="Sn_Error_DuplicateName" xml:space="preserve">
+    <value>"{0}" という名前のスニペットは既に存在しています。</value>
+  </data>
+  <data name="Sn_Error_InvalidShortcut" xml:space="preserve">
+    <value>"{0}" は有効なショートカットではありません。</value>
+  </data>
+  <data name="Sn_Error_DuplicateShortcut" xml:space="preserve">
+    <value>ショートカット {0} は別のスニペットによって既に使用されます。</value>
+  </data>
+  <data name="Sn_Error_ModifierRequired" xml:space="preserve">
+    <value>ショートカットには、キーが機能キーでない限り、CtrlまたはAltを含む必要があります。</value>
+  </data>
+  <data name="Sn_Error_Conflict" xml:space="preserve">
+    <value>ショートカット {0} は、既存のエディタショートカットと競合します。</value>
+  </data>
+  <data name="Menu_Tools_CompareDataFiles" xml:space="preserve">
+    <value>データファイルを比較...</value>
+  </data>
+  <data name="Menu_Tools_ApplyDataFilePatch" xml:space="preserve">
+    <value>データファイルパッチを適用…</value>
+  </data>
+  <data name="Compare_Title" xml:space="preserve">
+    <value>データファイルの比較</value>
+  </data>
+  <data name="Compare_Base" xml:space="preserve">
+    <value>ベース: {0}</value>
+  </data>
+  <data name="Compare_Compare" xml:space="preserve">
+    <value>比較: {0}</value>
+  </data>
+  <data name="Compare_BaseCurrent" xml:space="preserve">
+    <value>現在のデータ(未保存)</value>
+  </data>
+  <data name="Compare_Browse" xml:space="preserve">
+    <value>参照...</value>
+  </data>
+  <data name="Compare_SelectFile" xml:space="preserve">
+    <value>比較するデータファイルを選択します</value>
+  </data>
+  <data name="Compare_Warnings" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Compare_SavePatch" xml:space="preserve">
+    <value>パッチを保存...</value>
+  </data>
+  <data name="Compare_SavePatchDialogTitle" xml:space="preserve">
+    <value>データファイルパッチを保存</value>
+  </data>
+  <data name="Compare_SavingPatch" xml:space="preserve">
+    <value>パッチを保存しています...</value>
+  </data>
+  <data name="Compare_PatchSaved" xml:space="preserve">
+    <value>パッチ保存 ({0} を追加, {1} 削除, {2} 変更)。</value>
+  </data>
+  <data name="Compare_PatchSaveFailed" xml:space="preserve">
+    <value>パッチを保存できません: {0}</value>
+  </data>
+  <data name="Compare_FilterByName" xml:space="preserve">
+    <value>名前で絞り込む</value>
+  </data>
+  <data name="Compare_StatusDifferences" xml:space="preserve">
+    <value>差異</value>
+  </data>
+  <data name="Compare_StatusAll" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Compare_StatusAdded" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Compare_StatusRemoved" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Compare_StatusChanged" xml:space="preserve">
+    <value>変更内容</value>
+  </data>
+  <data name="Compare_StatusUnchanged" xml:space="preserve">
+    <value>変更なし</value>
+  </data>
+  <data name="Compare_StatusHeader" xml:space="preserve">
+    <value>状態</value>
+  </data>
+  <data name="Compare_ResourcesCount" xml:space="preserve">
+    <value>{0} リソース</value>
+  </data>
+  <data name="Compare_SelectedCount" xml:space="preserve">
+    <value>{0} 選択</value>
+  </data>
+  <data name="Compare_ClearSelection" xml:space="preserve">
+    <value>選択を解除</value>
+  </data>
+  <data name="Compare_ExportStructuredDiff" xml:space="preserve">
+    <value>エクスポート構造の差分...</value>
+  </data>
+  <data name="Compare_MergeSelected" xml:space="preserve">
+    <value>選択を結合...</value>
+  </data>
+  <data name="Compare_DeleteRemoved" xml:space="preserve">
+    <value>削除されたリソースを削除します</value>
+  </data>
+  <data name="Compare_PropertiesTab" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="Compare_GmlDiffTab" xml:space="preserve">
+    <value>GMLの差分</value>
+  </data>
+  <data name="Compare_BaseValue" xml:space="preserve">
+    <value>ベース</value>
+  </data>
+  <data name="Compare_CompareValue" xml:space="preserve">
+    <value>比較する</value>
+  </data>
+  <data name="Compare_DetailsHint" xml:space="preserve">
+    <value>リソースを選択して詳細を見る</value>
+  </data>
+  <data name="Compare_Loading" xml:space="preserve">
+    <value>{0}を読み込み中...</value>
+  </data>
+  <data name="Compare_Comparing" xml:space="preserve">
+    <value>{0}と比較しています…</value>
+  </data>
+  <data name="Compare_Finishing" xml:space="preserve">
+    <value>終了しています…</value>
+  </data>
+  <data name="Compare_Done" xml:space="preserve">
+    <value>完了: {0} を追加、{1} を削除、{2} 変更、{3} は変更なし。</value>
+  </data>
+  <data name="Compare_Cancelled" xml:space="preserve">
+    <value>比較はキャンセルされました。</value>
+  </data>
+  <data name="Compare_ComparisonFailed" xml:space="preserve">
+    <value>比較に失敗しました：{0}</value>
+  </data>
+  <data name="Compare_PropertyComparisonFailed" xml:space="preserve">
+    <value>プロパティの比較に失敗しました: {0}</value>
+  </data>
+  <data name="Compare_CodeComparisonFailed" xml:space="preserve">
+    <value>コードの比較に失敗しました: {0}</value>
+  </data>
+  <data name="Compare_OnlyInCompare" xml:space="preserve">
+    <value>このリソースは、比較したファイルにのみ存在します。</value>
+  </data>
+  <data name="Compare_OnlyInBase" xml:space="preserve">
+    <value>このリソースはベースファイルにのみ存在します。</value>
+  </data>
+  <data name="Compare_NoPropertyDifferences" xml:space="preserve">
+    <value>プロパティの違いはありません。</value>
+  </data>
+  <data name="Compare_Truncated" xml:space="preserve">
+    <value>最初の {0} の違いのみが表示されます。</value>
+  </data>
+  <data name="Compare_SubCodeDisassembly" xml:space="preserve">
+    <value>バイトコードの逆アセンブリとして、匿名関数のエントリが比較されます。</value>
+  </data>
+  <data name="Compare_DecompileFailed" xml:space="preserve">
+    <value>逆コンパイルに失敗しました。アセンブリコードを表示します。</value>
+  </data>
+  <data name="Compare_NoTextDifference" xml:space="preserve">
+    <value>逆コンパイル後のテキストに違いは見られません（バイトコードのレイアウトは異なる場合があります）。</value>
+  </data>
+  <data name="Compare_CodeMetadataInProperties" xml:space="preserve">
+    <value>コードのメタデータの違いは、「プロパティ」タブに一覧表示されます。</value>
+  </data>
+  <data name="Compare_NoDifferences" xml:space="preserve">
+    <value>違いなし</value>
+  </data>
+  <data name="Compare_NothingToExport" xml:space="preserve">
+    <value>エクスポートには違いはありません。</value>
+  </data>
+  <data name="Compare_ExportDialogTitle" xml:space="preserve">
+    <value>構造化された差分を保存する</value>
+  </data>
+  <data name="Compare_Exporting" xml:space="preserve">
+    <value>エクスポート構造の差分...</value>
+  </data>
+  <data name="Compare_ExportDone" xml:space="preserve">
+    <value>構造化された差分は保存しました。</value>
+  </data>
+  <data name="Compare_ExportFailed" xml:space="preserve">
+    <value>構造化された差分データのエクスポートに失敗しました: {0}</value>
+  </data>
+  <data name="Compare_MergeConfirmTitle" xml:space="preserve">
+    <value>結合の違い</value>
+  </data>
+  <data name="Compare_MergeConfirm" xml:space="preserve">
+    <value>{0} のリソースを現在のデータファイルに統合しますか？これにより、開いているデータが変更されます。変更内容を保持するには、その後データを保存してください。</value>
+  </data>
+  <data name="Compare_MergeNothing" xml:space="preserve">
+    <value>結合するリソースとして、追加、変更、または削除されたリソースを少なくとも1つ選択してください。</value>
+  </data>
+  <data name="Compare_MergeUnsupported" xml:space="preserve">
+    <value>{0}のリソースは結合に対応していないため、スキップされました。</value>
+  </data>
+  <data name="Compare_MergeResult" xml:space="preserve">
+    <value>結合が完了しました：{0} がインポートされ、{1} が上書きされ、{2} が削除され、{3} の警告、{4} のエラーが発生しました。</value>
+  </data>
+  <data name="Compare_MergeFailed" xml:space="preserve">
+    <value>結合に失敗しました: {0}</value>
+  </data>
+  <data name="Compare_Merging" xml:space="preserve">
+    <value>選択したリソースを統合しています...</value>
+  </data>
+  <data name="Compare_DeleteRemovedWarning" xml:space="preserve">
+    <value>削除されたリソースは現在のデータから削除されますが、未解決の参照が残る可能性があります。</value>
+  </data>
+  <data name="Compare_OpenDataFirst" xml:space="preserve">
+    <value>データファイルを比較する前にデータファイルを開きます。</value>
+  </data>
+  <data name="Compare_AllResources" xml:space="preserve">
+    <value>すべてのリソース</value>
+  </data>
+  <data name="Compare_Cat_Sequences" xml:space="preserve">
+    <value>シーケンス</value>
+  </data>
+  <data name="Compare_Cat_FilterEffects" xml:space="preserve">
+    <value>フィルター効果</value>
+  </data>
+  <data name="Compare_Cat_UINodes" xml:space="preserve">
+    <value>UIノード</value>
+  </data>
+  <data name="Msg_AutoSaveFailed" xml:space="preserve">
+    <value>自動保存に失敗しました：{0}</value>
+  </data>
+  <data name="Msg_AutoSaved" xml:space="preserve">
+    <value>自動保存されました {0}</value>
+  </data>
+  <data name="Settings_AutoSaveProject" xml:space="preserve">
+    <value>プロジェクトの変更内容を自動保存する</value>
+  </data>
+  <data name="Settings_AutoSaveProjectToolTip" xml:space="preserve">
+    <value>プロジェクトアセットへの編集内容が自動的にプロジェクトフォルダに書き込まれるため、クラッシュや強制終了が発生しても、保存されていない作業内容が失われることはありません。変更されたアセットのみが書き込まれ、保存はバックグラウンドで行われます。</value>
+  </data>
+  <data name="Settings_AutoSaveProjectInterval" xml:space="preserve">
+    <value>自動保存間隔(秒)</value>
+  </data>
+  <data name="Settings_AutoSaveProjectIntervalToolTip" xml:space="preserve">
+    <value>プロジェクトの自動保存間隔（秒）。30～3600以外の値は制限されます。</value>
+  </data>
+  <data name="Menu_Tools_OpenInExternalEditor" xml:space="preserve">
+    <value>外部エディタで選択したアセットを開く</value>
+  </data>
+  <data name="Msg_ExternalEditorFailed" xml:space="preserve">
+    <value>外部エディタを開くことができませんでした: {0}</value>
+  </data>
+  <data name="Msg_ExternalEditorNotSaved" xml:space="preserve">
+    <value>このアセットはファイルとして保存されません。 プロジェクトを最初に保存します。</value>
+  </data>
+  <data name="Settings_UiTouchMode" xml:space="preserve">
+    <value>タッチ操作に適したUI</value>
+  </data>
+  <data name="Settings_UiTouchMode_ToolTip" xml:space="preserve">
+    <value>ボタン、タブ、入力フィールドを拡大し、タッチ入力が正確に行えるようにします。</value>
+  </data>
+  <data name="Editor_Surround_For" xml:space="preserve">
+    <value>for</value>
+  </data>
+  <data name="Editor_Surround_While" xml:space="preserve">
+    <value>while</value>
+  </data>
+  <data name="Editor_Surround_Repeat" xml:space="preserve">
+    <value>リピート</value>
+  </data>
+  <data name="Editor_Surround_With" xml:space="preserve">
+    <value>with</value>
+  </data>
+  <data name="Editor_Surround_Until" xml:space="preserve">
+    <value>do … until</value>
+  </data>
+  <data name="Editor_Surround_If" xml:space="preserve">
+    <value>if</value>
   </data>
 </root>
