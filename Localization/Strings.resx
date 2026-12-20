@@ -7385,6 +7385,12 @@ It's highly recommended to restart the application.</value>
   <data name="Editor_Snippets_Manage" xml:space="preserve">
     <value>Manage snippets...</value>
   </data>
+  <data name="Editor_QmSnippets" xml:space="preserve">
+    <value>QmData / QmLua Templates</value>
+  </data>
+  <data name="Editor_QmSnippets_ToolTip" xml:space="preserve">
+    <value>Insert high-performance object and path-sugar templates for qmdata / qmlua</value>
+  </data>
   <data name="Sn_Title" xml:space="preserve">
     <value>Snippets</value>
   </data>
@@ -7672,5 +7678,31 @@ It's highly recommended to restart the application.</value>
   </data>
   <data name="Settings_UiTouchMode_ToolTip" xml:space="preserve">
     <value>Enlarge buttons, tabs and input fields so touch input is accurate.</value>
+  </data>
+  <data name="Settings_EnableQmSugar" xml:space="preserve">
+    <value>QmData / QmLua syntax sugar</value>
+  </data>
+  <data name="Settings_EnableQmSugar_ToolTip" xml:space="preserve">
+    <value>Allows @.path / @[...] path literals and qm.method / ql.method calls in GML. Disable to compile the source as ordinary GML.</value>
+  </data>
+  <data name="Menu_Tools_InstallQmSupport" xml:space="preserve">
+    <value>Install QmData + QmLua into data.win...</value>
+  </data>
+  <data name="Menu_Tools_InstallQmSupport_ToolTip" xml:space="preserve">
+    <value>Imports all qmdata/qmlua GML scripts, creates the persistent QmBridgeLayer object, and deploys the matching Windows DLLs next to data.win.</value>
+  </data>
+  <data name="Msg_QmInstallConfirm" xml:space="preserve">
+    <value>Install qmdata and qmlua into the loaded data file?
+This adds {0} wrapper scripts, the QmBridgeLayer object, and copies qmdata.dll/qmlua.dll next to data.win.</value>
+  </data>
+  <data name="Msg_QmInstallDone" xml:space="preserve">
+    <value>QmData / QmLua installed successfully.
+{0}</value>
+  </data>
+  <data name="Msg_QmInstallFailed" xml:space="preserve">
+    <value>Failed to install QmData / QmLua: {0}</value>
+  </data>
+  <data name="Msg_QmInstallNoData" xml:space="preserve">
+    <value>Open a data.win file first.</value>
   </data>
 </root>
