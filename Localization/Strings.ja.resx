@@ -7611,4 +7611,16 @@ Android 10では、そのために1つ追加の手順が必要です（アプリ
   <data name="Editor_Surround_If" xml:space="preserve">
     <value>if</value>
   </data>
+  <data name="Editor_QmSnippets" xml:space="preserve">
+    <value>QmData / QmLua テンプレート</value>
+  </data>
+  <data name="Editor_QmSnippets_ToolTip" xml:space="preserve">
+    <value>Qmdata / qmlua用の高性能オブジェクトとパスsugarテンプレートをインサート</value>
+  </data>
+  <data name="Settings_EnableQmSugar" xml:space="preserve">
+    <value>QmData/QmLuaシンタックスシュガー</value>
+  </data>
+  <data name="Settings_EnableQmSugar_ToolTip" xml:space="preserve">
+    <value>GMLの@.path / @[...]パスリテラルとqm.method / ql.method呼び出しを許可します。 通常のGMLとしてソースをコンパイルできません.</value>
+  </data>
 </root>
